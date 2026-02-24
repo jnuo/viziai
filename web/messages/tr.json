@@ -64,8 +64,8 @@
       }
     },
     "login": {
-      "testResults": "Tahlil Sonuçları",
       "signInWithGoogle": "Google ile Giriş Yap",
+      "secureLoginVia": "Güvenli giriş:",
       "signingIn": "Yönlendiriliyor…",
       "accessDenied": "Bu e-posta adresiyle giriş izniniz bulunmamaktadır.",
       "loginError": "Giriş yapılırken bir hata oluştu",

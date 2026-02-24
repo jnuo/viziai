@@ -64,8 +64,8 @@
       }
     },
     "login": {
-      "testResults": "Test Results",
       "signInWithGoogle": "Sign in with Google",
+      "secureLoginVia": "Secure login via",
       "signingIn": "Signing in…",
       "accessDenied": "You do not have permission to sign in with this email address.",
       "loginError": "An error occurred while signing in",
