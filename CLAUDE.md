@@ -74,7 +74,7 @@ git checkout -b feature/upload-improvements
 - **Database**: Neon Postgres (serverless)
 - **Auth**: NextAuth.js with Google OAuth
 - **Async Jobs**: Upstash QStash (PDF extraction queue)
-- **AI**: OpenAI GPT-4o Vision (extracts lab values from PDF images)
+- **AI**: OpenAI gpt-5-mini (extracts lab values from PDF images)
 - **Storage**: Vercel Blob (temporary PDF storage)
 - **Hosting**: Vercel
 
@@ -129,7 +129,7 @@ Required for deployment:
 - `NEXTAUTH_SECRET` - Generate with `openssl rand -base64 32`
 - `GOOGLE_CLIENT_ID` - From Google Cloud Console
 - `GOOGLE_CLIENT_SECRET` - From Google Cloud Console
-- `OPENAI_API_KEY` - For PDF extraction (GPT-4o Vision)
+- `OPENAI_API_KEY` - For PDF extraction (gpt-5-mini)
 - `QSTASH_URL` - Upstash QStash endpoint
 - `QSTASH_TOKEN` - Upstash QStash token
 - `QSTASH_CURRENT_SIGNING_KEY` - For request verification
