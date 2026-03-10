@@ -7,6 +7,13 @@ AI-powered blood test PDF analyzer with visual health insights. Built for tracki
 1. Use `/notion` skill to check tasks with topic `viziai`
 2. Show pending tasks and ask: "Work on these or something else?"
 
+**On Claude Code Web (no `gh` CLI):**
+
+- Skip step 3 in Git Workflow (`gh pr list`) — use `git log --oneline -5` only
+- Use `npm run deploy:staging` to deploy current branch to `staging.viziai.app` for testing
+- Use GitHub API via `curl` for PR/issue operations if `GITHUB_TOKEN` env var is set
+- Verification: `npm run typecheck && npm run lint` (works without external deps)
+
 ## Git Workflow Rules
 
 **CRITICAL - NEVER commit directly to main branch.**
@@ -154,11 +161,11 @@ Any Google account can sign in. Profile access is granted via the `profile_allow
 
 ## Domains
 
-| Environment | Domain                          | Purpose                                              |
-| ----------- | ------------------------------- | ---------------------------------------------------- |
-| Production  | `viziai.app` / `www.viziai.app` | Live app, auto-deploys on merge to main              |
-| Staging     | `staging.viziai.app`            | Preview deploys from feature branches, OAuth enabled |
-| Local       | `localhost:3000`                | Local dev                                            |
+| Environment | Domain                          | Purpose                                                                                 |
+| ----------- | ------------------------------- | --------------------------------------------------------------------------------------- |
+| Production  | `viziai.app` / `www.viziai.app` | Live app, auto-deploys on merge to main                                                 |
+| Staging     | `staging.viziai.app`            | Auto-deploys from `staging` branch, OAuth enabled. Deploy with `npm run deploy:staging` |
+| Local       | `localhost:3000`                | Local dev                                                                               |
 
 **Google Analytics**: `G-TWM75R9VKP` (viziai.app property, Stream ID: 13682442084)
 
@@ -169,7 +176,7 @@ Any Google account can sign in. Profile access is granted via the `profile_allow
 The CLI build produces a broken output (only a 404 page, no App Router routes). Deployments happen automatically when code is pushed/merged to `main` via GitHub integration.
 
 - **Production deploy:** Merge PR to `main` → Vercel auto-deploys to `viziai.app`
-- **Staging deploy:** Push to any feature branch → Vercel preview at `staging.viziai.app`
+- **Staging deploy:** `npm run deploy:staging` (force-pushes current branch to `staging`) → auto-deploys to `staging.viziai.app`
 - **To redeploy:** Use `npx vercel redeploy <deployment-url>` to re-promote a known-good deployment
 - **If you accidentally CLI-deployed:** Find the last good auto-deploy with `npx vercel ls --prod`, then `npx vercel redeploy <that-url>`
 
