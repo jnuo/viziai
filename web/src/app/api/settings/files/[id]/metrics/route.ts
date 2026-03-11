@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
-import { authOptions, getDbUserId, hasProfileAccess } from "@/lib/auth";
+import { authOptions, getDbUserId, getProfileAccessLevel } from "@/lib/auth";
 import { sql } from "@/lib/db";
 
 export const runtime = "nodejs";
@@ -67,13 +67,13 @@ export async function PUT(
 
     const file = files[0];
 
-    // Verify user has access to this profile
-    const hasAccess = await hasProfileAccess(userId, file.profile_id);
-    if (!hasAccess) {
+    // Verify user has editor or owner access to this profile
+    const accessLevel = await getProfileAccessLevel(userId, file.profile_id);
+    if (!accessLevel || accessLevel === "viewer") {
       return NextResponse.json(
         {
           error: "Forbidden",
-          message: "You don't have access to this file",
+          message: "You don't have write access to this file",
         },
         { status: 403 },
       );

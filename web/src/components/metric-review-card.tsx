@@ -8,6 +8,7 @@ import { Switch } from "@/components/ui/switch";
 import { cn } from "@/lib/utils";
 import {
   checkOutOfRange,
+  formatRefRange,
   type ExtractedMetric,
   type MetricField,
   type RenameInfo,
@@ -50,18 +51,6 @@ interface MetricReviewCardProps {
   ) => void;
 }
 
-function formatRefRange(
-  low: number | null | undefined,
-  high: number | null | undefined,
-): string | null {
-  const hasLow = low != null && !isNaN(Number(low));
-  const hasHigh = high != null && !isNaN(Number(high));
-  if (hasLow && hasHigh) return `${low}\u2013${high}`;
-  if (hasLow) return `\u2265${low}`;
-  if (hasHigh) return `\u2264${high}`;
-  return null;
-}
-
 export const MetricReviewCard = React.memo(function MetricReviewCard({
   metric,
   index,
@@ -82,7 +71,10 @@ export const MetricReviewCard = React.memo(function MetricReviewCard({
     metric.ref_high ?? null,
   );
 
-  const refRange = formatRefRange(metric.ref_low, metric.ref_high);
+  const hasRefRange = metric.ref_low != null || metric.ref_high != null;
+  const refRange = hasRefRange
+    ? formatRefRange(metric.ref_low, metric.ref_high)
+    : null;
   const expandedId = `metric-edit-${index}`;
 
   return (
