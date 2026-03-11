@@ -502,12 +502,12 @@ async function handler(
 const verified = verifySignatureAppRouter(handler);
 
 export const POST = async (...args: Parameters<typeof handler>) => {
-  if (process.env.QSTASH_CURRENT_SIGNING_KEY) {
-    return verified(...args);
-  }
-  // Local dev without QStash keys — skip signature check
+  // Local dev — skip QStash signature verification even if keys are in .env.local
   if (process.env.NODE_ENV === "development") {
     return handler(...args);
+  }
+  if (process.env.QSTASH_CURRENT_SIGNING_KEY) {
+    return verified(...args);
   }
   console.error(
     "[Worker] Production deploy missing QSTASH_CURRENT_SIGNING_KEY",
