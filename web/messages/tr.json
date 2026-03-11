@@ -1,0 +1,757 @@
+{
+  "common": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "change": "Değiştir",
+    "ok": "Tamam",
+    "back": "Geri",
+    "confirm": "Onayla",
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "errorOccurred": "Bir hata oluştu",
+    "errorRetry": "Bir hata oluştu. Lütfen tekrar deneyin.",
+    "somethingWentWrong": "Bir şeyler yanlış gitti",
+    "errorLogged": "Hata kaydedildi. Lütfen tekrar deneyin.",
+    "deleting": "Siliniyor...",
+    "deleteFailed": "Silme başarısız",
+    "saveFailed": "Kaydetme başarısız",
+    "updated": "Güncellendi",
+    "recordDeleted": "Kayıt silindi",
+    "confirmDelete": "Sil?",
+    "yesDelete": "Evet, Sil",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "redirecting": "Yönlendiriliyor…",
+    "creating": "Oluşturuluyor…",
+    "profile": "Profil",
+    "selectProfile": "Profil seçin",
+    "low": "Düşük",
+    "high": "Yüksek",
+    "normal": "Normal",
+    "highNormal": "Yüksek Normal",
+    "ascending": "artan sıra",
+    "descending": "azalan sıra",
+    "justNow": "Az önce",
+    "yesterday": "Dün",
+    "hoursAgo": "{count} saat önce",
+    "copyright": "© 2026 ViziAI. Tüm hakları saklıdır.",
+    "privacyLink": "Gizlilik Politikası",
+    "faqLink": "SSS",
+    "enabizGuideLink": "e-Nabız Rehberi",
+    "blog": "Blog",
+    "toggleTheme": "Tema değiştir",
+    "accessLevel": {
+      "owner": "Sahip",
+      "editor": "Düzenleyici",
+      "viewer": "Görüntüleyici"
+    },
+    "footerProduct": "Ürün",
+    "footerSupport": "Destek",
+    "footerPreferences": "Dil & Tema"
+  },
+  "pages": {
+    "landing": {
+      "heroTitle": "Kan tahlillerinizdeki değişiklikleri kolayca anlayın",
+      "heroDescription": "Laboratuvar PDF'lerinizi yükleyin. Değerlerinizi zaman içinde görün. Ailenizle paylaşın.",
+      "getStartedFree": "Ücretsiz Başla",
+      "benefits": {
+        "uploadPdf": "Herhangi bir lab PDF'i yükleyin",
+        "uploadPdfDesc": "Her dildeki tahlil sonuçlarını okur ve anlamlandırır. Taranmış belgeler dahil.",
+        "seeTrends": "Zaman içindeki trendleri görün",
+        "seeTrendsDesc": "Sizin için önemli metriklerin tarihsel değişimini kolayca gözlemleyin.",
+        "familyProfiles": "Aile profilleri",
+        "familyProfilesDesc": "Profilinizi eşinizle paylaşın. Babanız için profil oluşturun, kardeşlerinizle paylaşın."
+      },
+      "enabiz": {
+        "badge": "Türkiye'deki Kullanıcılar İçin",
+        "title": "e-Nabız Entegrasyonu",
+        "description": "Chrome eklentisi ile e-Nabız'daki tüm tahlillerinizi AI'a göndermeden, doğrudan aktarın. PDF indirmeye gerek yok.",
+        "cta": "Chrome Eklentisini Yükle",
+        "howItWorks": "Nasıl çalışır?"
+      },
+      "track": {
+        "badge": "Trend Takibi",
+        "title": "Değerlerinizin değişimini takip edin",
+        "description": "Her yüklediğiniz tahlil, grafiklerinize eklenir. Zaman içindeki değişimleri tek bakışta görün.",
+        "imageAlt": "ViziAI paneli - kan tahlili trendlerini gösteren grafikler",
+        "features": {
+          "autoUpdate": "Her tahlil yüklediğinizde grafikler otomatik güncellenir",
+          "atAGlance": "Normal, yüksek veya düşük — renkleriyle bir bakışta anlayın",
+          "familyTrends": "Aile bireylerinin trendlerini ayrı ayrı takip edin"
+        }
+      },
+      "security": {
+        "title": "Verileriniz güvende",
+        "euServers": {
+          "title": "AB Sunucuları",
+          "description": "Verileriniz Frankfurt, Almanya'da saklanır. KVKK/GDPR uyumlu."
+        },
+        "noPasswords": {
+          "title": "Şifre Saklanmaz",
+          "description": "Sadece Google ile giriş. Sistemimizde şifre tutulmaz."
+        },
+        "encrypted": {
+          "title": "Şifreli İletişim",
+          "description": "Tüm veriler aktarım sırasında şifrelenir (HTTPS)."
+        },
+        "rightToDelete": {
+          "title": "Silme Hakkı",
+          "description": "Tüm verilerinizi istediğiniz zaman silebilirsiniz."
+        }
+      },
+      "trust": {
+        "encrypted": "Şifreli",
+        "private": "Gizli",
+        "free": "Ücretsiz"
+      },
+      "faq": {
+        "title": "Sıkça Sorulan Sorular"
+      },
+      "finalCta": {
+        "title": "Sağlığınızı bugün takip etmeye başlayın",
+        "subtitle": "Sonsuza kadar ücretsiz. Kredi kartı gerekmez."
+      }
+    },
+    "login": {
+      "testResults": "Tahlil Sonuçları",
+      "signInWithGoogle": "Google ile Giriş Yap",
+      "signingIn": "Yönlendiriliyor…",
+      "accessDenied": "Bu e-posta adresiyle giriş izniniz bulunmamaktadır.",
+      "loginError": "Giriş yapılırken bir hata oluştu",
+      "termsAgreement": "Giriş yaparak Kullanım Koşulları ve Gizlilik Politikası'nı kabul etmiş olursunuz."
+    },
+    "upload": {
+      "title": "Tahlil Raporu Yükle",
+      "selectPdf": "PDF dosyası seç",
+      "testDate": "Tahlil Tarihi",
+      "metricName": "Metrik adı",
+      "value": "Değer",
+      "deleteMetric": "Metriği sil",
+      "reviewTitle": "Sonuçları İncele",
+      "confirmSave": "Onayla ve Kaydet",
+      "resultsAdded": "Tahlil sonuçları profilinize eklendi",
+      "selectProfile": "Lütfen bir profil seçin",
+      "onlyPdf": "Sadece PDF dosyaları kabul edilir",
+      "uploadFailed": "Yükleme başarısız",
+      "extractionFailed": "Veri çıkarma başarısız",
+      "dataLoadFailed": "Veri yüklenemedi",
+      "confirmFailed": "Onaylama başarısız",
+      "timeout": "5 dakika içinde tamamlanamadı. Lütfen tekrar deneyin.",
+      "dropHere": "PDF dosyasını buraya bırakın",
+      "dragOrClick": "PDF dosyasını sürükleyin veya tıklayın",
+      "uploading": "Dosya yükleniyor…",
+      "metrics": "Metrikler ({count})",
+      "metric": "Metrik",
+      "unit": "Birim",
+      "refMin": "Ref Min",
+      "refMax": "Ref Max",
+      "refMinAria": "Referans minimum",
+      "refMaxAria": "Referans maksimum",
+      "refPrefix": "Ref:",
+      "willBeAddedAs": "olarak eklenecek",
+      "willStayAs": "olarak kalacak",
+      "convertUnit": "Birim dönüştür",
+      "willConvertTo": "olarak kaydedilecek",
+      "willKeepOriginal": "orijinal kalacak",
+      "saving": "Kaydediliyor…",
+      "savedSuccessfully": "Başarıyla Kaydedildi",
+      "uploadAnother": "Başka Dosya Yükle",
+      "goToDashboard": "Dashboard'a Git",
+      "uploadNewFile": "Yeni Dosya Yükle",
+      "alreadyUploaded": "Bu dosya zaten yüklenmiş: {date}",
+      "reportCapReached": "Rapor sınırına ulaşıldı",
+      "reportCapDescription": "Bu profil ücretsiz plan sınırına ulaştı ({max} rapor). Pro plan yakında.",
+      "orImportFromEnabiz": "veya e-Nabız'dan içe aktar",
+      "enabizImportTitle": "e-Nabız'dan İçe Aktar",
+      "enabizImportDescription": "e-Nabız'daki tahlil sonuçlarınızı Chrome eklentisiyle tek tıkla ViziAI'a aktarın.",
+      "enabizStep1": "Chrome Web Mağazası'ndan eklentiyi yükleyin",
+      "enabizStep2": "Ayarlar → API Anahtarları sayfasından bir anahtar oluşturun",
+      "enabizStep3": "enabiz.gov.tr → Tahlillerim sayfasında \"ViziAI'a Gönder\" butonuna tıklayın",
+      "installExtension": "Chrome Eklentisini Yükle",
+      "createApiKey": "API Anahtarı Oluştur",
+      "setupGuideLink": "Nasıl kurulur?"
+    },
+    "enabizImport": {
+      "reviewTitle": "e-Nabız İçe Aktarımını İncele",
+      "testDate": "Tahlil Tarihi",
+      "metricName": "Metrik adı",
+      "value": "Değer",
+      "unit": "Birim",
+      "refMin": "Ref Min",
+      "refMax": "Ref Max",
+      "refMinAria": "Referans minimum",
+      "refMaxAria": "Referans maksimum",
+      "refPrefix": "Ref:",
+      "metric": "Metrik",
+      "metrics": "Metrikler ({count})",
+      "deleteMetric": "Metriği sil",
+      "willBeAddedAs": "olarak eklenecek",
+      "willStayAs": "olarak kalacak",
+      "convertUnit": "Birim dönüştür",
+      "willConvertTo": "olarak kaydedilecek",
+      "willKeepOriginal": "orijinal kalacak",
+      "confirmSave": "Onayla ve Kaydet",
+      "confirmFailed": "Onaylama başarısız",
+      "skipImport": "Atla",
+      "savedSuccessfully": "Başarıyla Kaydedildi",
+      "resultsAdded": "Tahlil sonuçları e-Nabız'dan içe aktarıldı",
+      "goToDashboard": "Dashboard'a Git",
+      "importingToProfile": "Bu tahliller {profileName} profiline eklenecek",
+      "loadFailed": "İçe aktarım verileri yüklenemedi",
+      "alreadyProcessed": "İçe Aktarım Zaten İşlendi",
+      "alreadyProcessedDescription": "Bu içe aktarım zaten onaylanmış veya süresi dolmuş.",
+      "collision": {
+        "title": "Bu tarih için mevcut rapor bulundu",
+        "highSimilarity": "Bu rapor profilinizde zaten var gibi görünüyor.",
+        "lowSimilarity": "Bu tarihte benzer metriklerle bir rapor mevcut.",
+        "overlapInfo": "%{similarity} benzerlik — {existingCount} mevcut / {newCount} yeni metrikten {overlapping} eşleşme (kaynak: {source})",
+        "skip": "İçe aktarmayı atla",
+        "skipDescription": "Bu raporu içe aktarma — kopya.",
+        "overwrite": "Mevcut raporun üzerine yaz",
+        "overwriteDescription": "Mevcut raporun metriklerini bu yeni değerlerle değiştir.",
+        "createSeparate": "Ayrı rapor oluştur",
+        "createSeparateDescription": "Her iki raporu da sakla. Bu aynı tarih için farklı bir test türü.",
+        "selectAction": "Bu durumu nasıl çözelim?",
+        "recommendSkip": "Bu değerler zaten kayıtlı raporla neredeyse aynı. Atlamanızı öneriyoruz.",
+        "recommendSeparate": "Mevcut raporla farklar var. Karşılaştırmayı inceleyin ve uygun seçeneği belirleyin.",
+        "existing": "Mevcut",
+        "new": "Yeni"
+      }
+    },
+    "dashboard": {
+      "loadingData": "Veriler yükleniyor…",
+      "metricOrderFailed": "Metrik sıralaması yüklenemedi.",
+      "sortSaveFailed": "Sıralama kaydedilemedi. Lütfen tekrar deneyin.",
+      "sortReset": "Sıralama varsayılana döndürüldü.",
+      "sortResetFailed": "Sıralama sıfırlanamadı. Lütfen tekrar deneyin.",
+      "moveTopFailed": "Metrik en üste taşınamadı. Lütfen tekrar deneyin.",
+      "clearSearch": "Aramayı temizle",
+      "closeSearch": "Aramayı kapat",
+      "resizeMetricGrid": "Metrik alanını boyutlandır",
+      "values": "Değerler",
+      "lastValue": "Son Değer",
+      "lastValueShort": "Son",
+      "average": "Ortalama",
+      "averageShort": "Ort.",
+      "all": "Tümü",
+      "last90": "Son 90 gün",
+      "last30": "Son 30 gün",
+      "last15": "Son 15 gün",
+      "search": "Ara",
+      "searchPlaceholder": "Ara…",
+      "searchMetric": "Metrik ara",
+      "sort": "Sırala",
+      "sortTitle": "Metrikleri Sırala",
+      "sortDescription": "Sıralamayı değiştirmek için metrikleri sürükleyin",
+      "resetDefault": "Varsayılana Dön",
+      "sendToTop": "En üste gönder",
+      "details": "Detaylar",
+      "refRange": "Referans aralığı",
+      "minimum": "Minimum",
+      "maximum": "Maksimum",
+      "status": "Durum",
+      "noData": "Veri yok",
+      "nValues": "{count} değer",
+      "weight": "Kilo",
+      "bpSystolic": "Tansiyon (Sistolik)",
+      "bpDiastolic": "Tansiyon (Diastolik)",
+      "dataLoadFailed": "Veriler yüklenemedi"
+    },
+    "settings": {
+      "testReports": "Tahliller",
+      "weight": "Kilo",
+      "bloodPressure": "Tansiyon",
+      "uploadDate": "Yüklenme",
+      "testDate": "Tahlil Tarihi",
+      "noTestDate": "Tahlil tarihi yok",
+      "filesLoadFailed": "Dosyalar yüklenemedi",
+      "filesLoadError": "Dosyalar yüklenirken bir hata oluştu",
+      "deletionFailed": "Silme başarısız",
+      "fileNotFound": "Dosya bulunamadı",
+      "fileDetailsFailed": "Dosya detayları yüklenemedi",
+      "valueRequired": "Değer boş olamaz",
+      "metricUpdated": "Metrik güncellendi",
+      "uploadedFiles": "Yüklenen Dosyalar",
+      "fileName": "Dosya Adı",
+      "metricCount": "Metrik",
+      "viewValues": "Değerleri Gör",
+      "metricsWillBeDeleted": "{count} metrik silinecek.",
+      "fileDeleted": "Dosya silindi",
+      "fileDeleteError": "Dosya silinirken hata oluştu",
+      "noFilesYet": "Henüz yüklenmiş dosya yok.",
+      "testPrefix": "Tahlil:",
+      "testName": "Test Adı",
+      "reference": "Referans",
+      "noMetricsFound": "Bu dosyada metrik bulunamadı.",
+      "testDateLabel": "Tahlil tarihi: {date}",
+      "refMinLabel": "Ref. Min",
+      "refMaxLabel": "Ref. Max",
+      "refPrefix": "Ref:",
+      "unsorted": "sıralanmamış",
+      "actions": "İşlemler"
+    },
+    "preferences": {
+      "title": "Ayarlar",
+      "account": "Hesap",
+      "displayName": "Görünen Ad",
+      "displayNamePlaceholder": "Adınız",
+      "displayNameHint": "Paylaşılan profillerde adınız böyle görünür.",
+      "email": "E-posta",
+      "emailHint": "Google hesabınız tarafından yönetilir. Buradan değiştirilemez.",
+      "language": "Dil",
+      "languageLabel": "Arayüz Dili",
+      "languageHint": "Giriş yaptığınızda tüm cihazlarda dili değiştirir.",
+      "timezone": "Saat Dilimi",
+      "timezoneLabel": "Saat Diliminiz",
+      "timezoneHint": "Tarih ve saatlerin gösteriminde kullanılır.",
+      "theme": "Görünüm",
+      "themeLabel": "Tema",
+      "themeSystem": "Sistem Varsayılanı",
+      "themeLight": "Açık",
+      "themeDark": "Koyu",
+      "themeHint": "Giriş yaptığınızda tüm cihazlarda senkronize edilir."
+    },
+    "access": {
+      "profileDescription": "Tahlil sonuçlarını yükleyip zaman içindeki değişimleri takip edin.",
+      "createProfile": "Yeni Profil Oluştur",
+      "leaveProfile": "Profilden Ayrıl",
+      "deleteProfile": "Profili Sil",
+      "accessManagement": "Erişim Yönetimi",
+      "noProfilesYet": "Henüz hiç profiliniz yok",
+      "createProfileDescription": "Takip etmek istediğiniz kişi için yeni bir profil oluşturun. Tahlil sonuçlarını yükleyip zaman içindeki değişimleri takip edebilirsiniz.",
+      "membersWithAccess": "Erişimi Olanlar",
+      "leaveConfirm": "Bu profilden ayrılmak istediğinize emin misiniz? Tekrar erişim için yeni bir davet gerekir.",
+      "yesLeave": "Evet, Ayrıl",
+      "invite": "Davet Et",
+      "pendingInvites": "Bekleyen Davetler",
+      "notYetJoined": "Henüz Katılmadı",
+      "deleteConfirm": "Bu profili silmek istediğinize emin misiniz? Bu işlem geri alınamaz.",
+      "deleteDataTitle": "Silinecek veriler:",
+      "deleteReportCount": "{count} tahlil raporu",
+      "deleteBpCount": "{count} tansiyon kaydı",
+      "deleteWeightCount": "{count} kilo kaydı",
+      "deleteSharedWarning": "Bu profil {count} kişiyle paylaşılmış. Erişimleri kaldırılacak:",
+      "removeMember": "Üyeyi kaldır",
+      "removeConfirmText": "{name} artık bu profile erişemeyecek.",
+      "removeConfirm": "Kaldır",
+      "copyLink": "Bağlantıyı kopyala",
+      "revokeInvite": "Daveti iptal et",
+      "revokeInviteConfirm": "{email} için davet iptal edilecek. Davet bağlantısını kullanamayacaklar.",
+      "removeAllowedEmail": "Kaldır",
+      "removeAllowedEmailConfirm": "{email} kayıt olsa bile artık bu profile erişemeyecek.",
+      "pending": "Bekliyor",
+      "accountNotCreated": "Hesap oluşturmamış",
+      "awaitingRegistration": "Kayıt Bekleniyor"
+    },
+    "onboarding": {
+      "visualize": "Tahlil sonuçlarınızı görselleştirin ve sağlık trendlerinizi takip edin.",
+      "createProfileTitle": "Profil Oluşturun",
+      "addProfile": "Yeni Profil Ekle",
+      "profileNameLabel": "Profil Adı",
+      "profileNamePlaceholder": "örn: Yüksel O.",
+      "profileNameRequired": "Profil adı gerekli",
+      "profileCreated": "Profil Oluşturuldu",
+      "profileCreateFailed": "Profil oluşturulamadı",
+      "enterPersonName": "Tahlil sonuçlarını takip etmek istediğiniz kişinin adını girin",
+      "welcomeTitle": "ViziAI'ya Hoş Geldiniz",
+      "step1Title": "Profil oluşturun",
+      "step1Description": "Kendiniz veya aile üyeleriniz için",
+      "step2Title": "PDF yükleyin",
+      "step2Description": "AI tahlil raporlarınızı otomatik analiz eder",
+      "step3Title": "Trendleri takip edin",
+      "step3Description": "Zaman içinde değişimleri görselleştirin",
+      "getStarted": "Başlayın",
+      "nameHint": "Bu ad sadece size görünür ve istediğiniz zaman değiştirebilirsiniz",
+      "uploadPromptDescription": "Şimdi ilk tahlil raporunuzu yükleyebilirsiniz",
+      "uploadPdf": "PDF Yükle",
+      "dropHere": "PDF dosyasını buraya bırakın",
+      "dragOrClick": "Sürükleyip bırakın veya tıklayın",
+      "skipForNow": "Şimdilik Atla"
+    },
+    "apiKeys": {
+      "title": "API Anahtarları",
+      "createKey": "Anahtar Oluştur",
+      "createKeyTitle": "API Anahtarı Oluştur",
+      "keyNameLabel": "Anahtar Adı",
+      "noKeys": "Henüz API anahtarı yok",
+      "noKeysDescription": "e-Nabız Chrome eklentisini profilinize bağlamak için bir API anahtarı oluşturun.",
+      "extensionTitle": "e-Nabız Chrome Eklentisi",
+      "extensionDescription": "Tahlil sonuçlarını e-Nabız'dan doğrudan ViziAI'a aktarın — PDF yüklemeye gerek yok. Sadece masaüstü Chrome.",
+      "guideLink": "Kurulum Rehberi",
+      "lastUsed": "Son kullanım",
+      "revokeKey": "Anahtarı iptal et",
+      "confirmRevoke": "İptal Et",
+      "revoked": "İptal Edildi",
+      "revokedKeys": "İptal Edilen Anahtarlar",
+      "keyWarning": "Bu anahtarı şimdi kopyalayın. Tekrar göremezsiniz.",
+      "done": "Tamam"
+    },
+    "invite": {
+      "profileInvite": "Profil Daveti",
+      "inviteNotFound": "Davet Bulunamadı",
+      "linkInvalid": "Bu bağlantı geçerli değil.",
+      "inviteCancelled": "Davet İptal Edilmiş",
+      "inviteAlreadyUsed": "Davet Zaten Kullanılmış",
+      "inviteAlreadyAccepted": "Bu davet daha önce kabul edilmiş.",
+      "inviteExpired": "Davet Süresi Dolmuş",
+      "inviteLoadError": "Davet bilgileri yüklenirken bir hata oluştu.",
+      "accessGranted": "Erişim Verildi",
+      "inviteLink": "Davet Bağlantısı",
+      "now": "artık",
+      "revokedDescription": "{profileName} profiline erişim daveti iptal edilmiş.",
+      "expiredDescription": "{profileName} profiline erişim davetinin süresi dolmuş.",
+      "invitedToProfile": "Sizi aşağıdaki profile davet etti:",
+      "accessLevelLabel": "Erişim seviyesi:",
+      "emailMismatchTitle": "E-posta adresi uyuşmuyor",
+      "emailMismatchDescription": "Bu davet {email} için gönderildi.",
+      "loggedInAs": "Şu anda {email} ile giriş yapmış durumdasınız.",
+      "acceptInvite": "Daveti Kabul Et",
+      "claimFailed": "Davet kabul edilemedi"
+    }
+  },
+  "components": {
+    "header": {
+      "mainNav": "Ana navigasyon",
+      "home": "ViziAI - Ana sayfa",
+      "testReports": "Tahliller",
+      "add": "Ekle",
+      "addBP": "Tansiyon Ekle",
+      "addWeight": "Kilo Ekle",
+      "uploadReport": "Tahlil Yükle",
+      "userMenu": "Kullanıcı menüsü",
+      "profiles": "Profiller",
+      "lightTheme": "Açık Tema",
+      "darkTheme": "Koyu Tema",
+      "logout": "Çıkış",
+      "login": "Giriş Yap",
+      "settings": "Ayarlar",
+      "changeLanguage": "Dili değiştir",
+      "apiKeys": "API Anahtarları"
+    },
+    "extraction": {
+      "readingPdf": "PDF okunuyor…",
+      "scanningPages": "Sayfalar taranıyor…",
+      "findingValues": "Tahlil değerleri bulunuyor…",
+      "checkingRanges": "Referans aralıkları kontrol ediliyor…",
+      "normalizingNames": "Metrik isimleri normalize ediliyor…",
+      "structuringData": "Veriler yapılandırılıyor…",
+      "aiAnalyzing": "AI Analiz Ediyor"
+    },
+    "emptyState": {
+      "noReports": "Henüz tahlil raporu yok",
+      "startByUploading": "İlk raporunuzu yükleyerek başlayın.",
+      "startByUploadingFor": "için ilk tahlil raporunu yükleyerek başlayın.",
+      "aiExtracts": "AI destekli sistemimiz PDF'lerden verileri otomatik çıkarır.",
+      "uploadFirst": "İlk Tahlilini Yükle"
+    },
+    "onboardingChecklist": {
+      "title": "Kullanıma Başlayın",
+      "subtitle": "ViziAI'dan en iyi şekilde yararlanmak için bu adımları tamamlayın.",
+      "uploadReports": "Rapor yükle ({count}/3)",
+      "logWeight": "Kilo kaydet",
+      "logBloodPressure": "Tansiyon kaydet",
+      "uploadNext": "Sonraki Raporu Yükle"
+    },
+    "ghostedChart": {
+      "needMoreData": "Zaman içindeki değişimleri görmek için başka bir rapor yükleyin.",
+      "uploadAnother": "Rapor Yükle"
+    },
+    "profileSwitcher": {
+      "selectProfile": "Profil Seç",
+      "addProfile": "Yeni Profil Ekle",
+      "reportCount": "{count}/{max} rapor"
+    },
+    "inviteModal": {
+      "sendFailed": "Davet gönderilemedi",
+      "inviteTitle": "{profileName} — Davet Et",
+      "knownUsers": "Mevcut Kişiler",
+      "orEnterEmail": "Veya e-posta girin",
+      "emailLabel": "E-posta",
+      "accessLevelLabel": "Erişim Seviyesi",
+      "invite": "Davet Et",
+      "shareLink": "Bu bağlantıyı davet edilen kişiyle paylaşın:",
+      "shareOnWhatsApp": "WhatsApp ile Paylaş",
+      "whatsAppMessage": "{profileName} profilini seninle paylaşmak istiyorum. Bu bağlantıyla erişim sağlayabilirsin: {url}",
+      "directAccessGranted": "{name} artık {profileName} profiline erişebilir. Kendisine e-posta ile bilgi verdik.",
+      "directWhatsAppHint": "İsterseniz WhatsApp üzerinden de bilgilendirebilirsiniz:",
+      "directWhatsApp": "WhatsApp'ta Bilgilendir",
+      "whatsAppMessageDirect": "{profileName} profilini ViziAI'da seninle paylaştım. Değerlerini görmek için {url} adresine gir.",
+      "pickContact": "Rehberden Seç",
+      "emailSent": "{email} adresine davet e-postası gönderildi",
+      "inviteSentTitle": "Davet Gönderildi",
+      "inviteSentBody": "{email} adresine davet e-postası gönderdik. Kaydolduktan sonra erişim sağlayacak. Davetin süresi 30 gün içinde dolar.",
+      "shareAlternative": "İsterseniz WhatsApp üzerinden de paylaşabilirsiniz:",
+      "linkDisclaimer": "Bu bağlantı herkese açık değildir. Yalnızca {email} adresiyle giriş yapanlar erişebilir."
+    },
+    "metricChart": {
+      "removeChart": "Grafiği kaldır",
+      "noData": "Veri bulunamadı",
+      "noValue": "Veri yok",
+      "range": "Aralık",
+      "refMin": "Min",
+      "refMax": "Maks"
+    },
+    "notification": {
+      "viewProfiles": "Profilleri gör",
+      "someone": "Birisi",
+      "addedToProfile": "{grantor} seni {profileName} profiline {level} olarak ekledi."
+    }
+  },
+  "tracking": {
+    "systolicFriendly": "Büyük Tansiyon (Sistolik)",
+    "diastolicFriendly": "Küçük Tansiyon (Diastolik)",
+    "pulse": "Nabız",
+    "weightPlaceholder": "Sabah aç karnına…",
+    "dataLoadFailed": "Veriler yüklenemedi",
+    "dataLoadError": "Veriler yüklenirken bir hata oluştu",
+    "validWeight": "Geçerli bir kilo değeri girin (1-500)",
+    "validBP": "Geçerli tansiyon değerleri girin",
+    "validPulse": "Geçerli bir nabız değeri girin (20-250)",
+    "registrationFailed": "Kayıt başarısız",
+    "profilesLoadFailed": "Profiller yüklenemedi",
+    "addBPTitle": "Tansiyon Ekle",
+    "addWeightTitle": "Kilo Ekle",
+    "bpSaved": "Tansiyon kaydedildi",
+    "addingMeasurementFor": "{profileName} için ölçüm ekliyorsunuz",
+    "systolicUpper": "Sistolik (büyük)",
+    "diastolicLower": "Diastolik (küçük)",
+    "pulseOptional": "Nabız (isteğe bağlı)",
+    "existingEntryWarning": "Bugün zaten kayıt var ({time}'de {values}). Değiştirmek ister misin?",
+    "recentMeasurements": "Son ölçümler",
+    "date": "Tarih",
+    "weightKgLabel": "Kilo (kg)",
+    "note": "Not",
+    "actions": "İşlemler",
+    "noRecords": "Henüz kayıt yok.",
+    "systolicDiastolic": "Sistolik/Diastolik",
+    "systolic": "Sistolik",
+    "diastolic": "Diastolik",
+    "replace": "Değiştir",
+    "weightLabel": "Kilo",
+    "weightSaved": "Kilo kaydedildi",
+    "kgFromLast": "{diff} kg son ölçümden",
+    "noteOptional": "Not (isteğe bağlı)",
+    "existingWeightWarning": "Bugün zaten kayıt var ({time}'de {weight} kg). Değiştirmek ister misin?"
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "lastUpdated": "Son güncelleme: 28 Şubat 2026",
+    "intro": "ViziAI gizliliğinizi ciddiye alır. Bu politika, hangi verileri topladığımızı, nasıl kullandığımızı ve haklarınızı açıklar. Basit ve şeffaf tutuyoruz.",
+    "dataCollection": {
+      "title": "Neler Topluyoruz",
+      "description": "ViziAI'yı kullandığınızda şunları topluyoruz:",
+      "items": {
+        "account": "Google hesap e-postanız ve adınız (kimlik doğrulama için)",
+        "bloodTests": "Yüklediğiniz kan testi PDF dosyaları (işleme sırasında geçici olarak saklanır)",
+        "labValues": "Çıkarılan laboratuvar değerleri, metrik adları ve referans aralıkları",
+        "tracking": "Manuel olarak girdiğiniz sağlık takip verileri (kilo, tansiyon)",
+        "usage": "Google Analytics aracılığıyla temel kullanım analizleri (sayfa ziyaretleri, özellik kullanımı)"
+      }
+    },
+    "dataStorage": {
+      "title": "Verilerinizi Nasıl Saklıyoruz",
+      "description": "Verileriniz Neon Postgres veritabanında güvenli bir şekilde saklanır. PDF dosyaları işleme sırasında geçici olarak Vercel Blob'da saklanır ve çıkarma tamamlandıktan sonra silinir. Tüm bağlantılar HTTPS şifreleme kullanır."
+    },
+    "aiProcessing": {
+      "title": "Yapay Zeka İşleme",
+      "description": "Bir kan testi PDF'i yüklediğinizde, belgeden laboratuvar değerlerini çıkarmak için OpenAI'nin API'sini kullanıyoruz. PDF içeriği işleme için OpenAI'ye gönderilir ve OpenAI'nin veri kullanım politikalarına tabidir. Sağlık verilerinizi yapay zeka modellerini eğitmek için kullanmıyoruz."
+    },
+    "cookies": {
+      "title": "Çerezler",
+      "description": "Kimlik doğrulama (oturumunuzu açık tutma) ve dil tercihi çerezi (dil seçiminizi hatırlama) için temel çerezler kullanıyoruz. Google Analytics anonim kullanım istatistikleri için çerez kullanır. Reklam veya izleme çerezleri kullanmıyoruz."
+    },
+    "gdpr": {
+      "title": "Haklarınız",
+      "description": "Aşağıdaki haklara sahipsiniz:",
+      "items": {
+        "access": "Hakkınızda sakladığımız tüm verilere erişim",
+        "export": "Verilerinizi standart bir formatta dışa aktarma",
+        "delete": "Hesabınızın ve ilişkili tüm verilerin silinmesini talep etme",
+        "correct": "Hatalı verileri düzeltme",
+        "withdraw": "Onayınızı geri çekme ve hizmeti istediğiniz zaman kullanmayı bırakma"
+      }
+    },
+    "dataDeletion": {
+      "title": "Veri Silme",
+      "description": "Ayarlar sayfasından tek tek raporları, profilleri veya tüm hesabınızı silebilirsiniz. Veri sildiğinizde, veritabanımızdan kalıcı olarak kaldırılır. Geri alma imkanı yoktur."
+    },
+    "contact": {
+      "title": "İletişim",
+      "description": "Gizlilikle ilgili sorular veya veri talepleri için bize ulaşın:",
+      "email": "privacy@viziai.app"
+    }
+  },
+  "faq": {
+    "title": "Sıkça Sorulan Sorular",
+    "subtitle": "ViziAI hakkında merak ettikleriniz",
+    "metaDescription": "ViziAI nasıl çalışır, tahlil nasıl yüklenir, e-Nabız aktarımı nasıl yapılır? Kan tahlili takip platformu hakkında sık sorulan sorular ve yanıtları.",
+    "questions": {
+      "whatIsViziAI": {
+        "q": "ViziAI nedir?",
+        "a": "ViziAI, kan tahlili sonuçlarınızı PDF olarak yüklemenizi ve yapay zeka ile analiz etmenizi sağlayan bir sağlık takip platformudur. Değerlerinizi zaman içinde grafiklerle takip edebilir, aile bireylerinin sonuçlarını ayrı profillerde yönetebilirsiniz."
+      },
+      "noMedicalAdvice": {
+        "q": "ViziAI tahlil sonuçlarımı yorumluyor mu? Hastalık teşhisi koyuyor mu?",
+        "a": "Hayır. ViziAI tahlil sonuçlarınızı sadece organize eder — farklı dillerdeki ve laboratuvarlardaki raporlarınızı tek bir yerde toplar, metrik isimlerini eşleştirir ve trendlerinizi gösterir. Herhangi bir tıbbi yorum, teşhis veya tedavi önerisi yapmaz. Sonuçlarınızı her zaman doktorunuzla değerlendirin."
+      },
+      "howToUpload": {
+        "q": "Tahlil sonuçlarımı nasıl yüklerim?",
+        "a": "Dashboard'dan \"Tahlil Yükle\" butonuna tıklayın ve PDF dosyanızı sürükleyip bırakın. Yapay zekamız PDF'i okuyarak metrik adlarını, değerleri ve referans aralıklarını otomatik olarak çıkarır. Sonuçları inceleyip onayladıktan sonra profilinize kaydedilir."
+      },
+      "enabizImport": {
+        "q": "e-Nabız'dan aktarım yapabilir miyim?",
+        "a": "Evet! <cws>Chrome eklentimizi</cws> yükleyin, bir API anahtarı oluşturun ve eklentiye yapıştırın. Ardından enabiz.gov.tr'deki Tahlillerim sayfasında \"ViziAI'a Gönder\" butonuna tıklayarak sonuçlarınızı tek tıkla aktarabilirsiniz. Adım adım talimatlar için <guide>kurulum rehberimize</guide> bakın."
+      },
+      "dataSecure": {
+        "q": "Verilerim güvende mi?",
+        "a": "Evet. Verileriniz güvenli bir Neon Postgres veritabanında saklanır ve tüm bağlantılar HTTPS şifreleme kullanır. Yüklenen PDF'ler işleme sonrası silinir. Verilerinize yalnızca siz ve erişim izni verdiğiniz kişiler ulaşabilir."
+      },
+      "familyTracking": {
+        "q": "Aile bireylerimin verilerini nasıl takip ederim?",
+        "a": "Her aile üyesi için ayrı bir profil oluşturabilirsiniz. Profilleri diğer kişilerle paylaşabilir ve sahip, düzenleyici veya görüntüleyici olarak erişim seviyesi belirleyebilirsiniz."
+      },
+      "isFree": {
+        "q": "ViziAI ücretsiz mi?",
+        "a": "Şu anda ViziAI tamamen ücretsizdir. İleride gelişmiş özellikler sunan ücretli bir plan ekleyeceğiz, ancak her zaman ücretsiz bir katman olacak."
+      },
+      "languages": {
+        "q": "Hangi dilleri destekliyorsunuz?",
+        "a": "ViziAI arayüzü Türkçe, İngilizce, İspanyolca, Almanca, Fransızca ve Felemenkçe dillerini destekler. Yapay zekamız bu altı dildeki laboratuvar PDF'lerini de işleyebilir."
+      },
+      "testsAbroad": {
+        "q": "Yurt dışında yaptırdığım testleri yükleyebilir miyim?",
+        "a": "Evet! Desteklenen dillerdeki (Türkçe, İngilizce, İspanyolca, Almanca, Fransızca, Felemenkçe) herhangi bir ülkenin laboratuvar raporlarını yükleyebilirsiniz. Tüm sonuçlar tek bir panoda birleştirilir."
+      },
+      "afterUpload": {
+        "q": "PDF yükledikten sonra ne olur?",
+        "a": "Yapay zekamız PDF'inizi okur ve her metrik adını, değerini ve referans aralığını çıkarır. Sonuçları bir inceleme adımında görebilir, düzeltebilir ve onaylayabilirsiniz. Onayladıktan sonra veriler profilinize kaydedilir ve dashboard'da görünür."
+      },
+      "whoCanSee": {
+        "q": "Verilerimi kim görebilir?",
+        "a": "Yalnızca siz ve profil paylaşım ayarlarından açıkça erişim izni verdiğiniz kişiler. Her paylaşım için sahip, düzenleyici veya görüntüleyici olarak erişim seviyesi belirleyebilirsiniz."
+      },
+      "deleteData": {
+        "q": "Verilerimi silebilir miyim?",
+        "a": "Evet. Ayarlar sayfasından tek tek raporları, profilleri veya tüm hesabınızı silebilirsiniz. Silinen veriler veritabanından kalıcı olarak kaldırılır ve geri alınamaz."
+      },
+      "colorMeaning": {
+        "q": "Renkler ne anlama geliyor?",
+        "a": "Yeşil, değerin referans aralığında olduğunu gösterir. Sarı/kehribar, sınır değerleri ifade eder. Terracotta (turuncu-kahve), değerin referans aralığının dışında olduğunu belirtir. Parlak kırmızı yerine terracotta kullanarak gereksiz panik yaratmaktan kaçınıyoruz."
+      },
+      "referenceRanges": {
+        "q": "Referans aralıkları nereden geliyor?",
+        "a": "Referans aralıkları doğrudan yüklediğiniz PDF'den çıkarılır — yani laboratuvarınızın belirlediği gerçek aralıkları kullanırız. Farklı laboratuvarlar farklı aralıklar kullanabilir ve bu normaldir."
+      },
+      "mobileApp": {
+        "q": "Mobil uygulama var mı?",
+        "a": "ViziAI şu anda bir web uygulamasıdır, ancak mobil cihazlarda mükemmel çalışacak şekilde tasarlanmıştır. Telefonunuzun tarayıcısından viziai.app adresine giderek tam deneyimi yaşayabilirsiniz."
+      },
+      "chromeExtension": {
+        "q": "Chrome eklentisi nasıl çalışır?",
+        "a": "<cws>Chrome Web Mağazası'ndan eklentimizi</cws> yükleyin. viziai.app'de API anahtarı oluşturup eklenti penceresine yapıştırın. Ardından enabiz.gov.tr → Tahlillerim sayfasında her raporun yanında \"ViziAI'a Gönder\" butonu belirir. Tek tıkla sonuçlarınız aktarılır. Detaylı talimatlar için <guide>kurulum rehberimize</guide> göz atın."
+      }
+    },
+    "contact": {
+      "title": "Hâlâ sorunuz mu var?",
+      "subtitle": "Bize mesaj gönderin, en kısa sürede döneceğiz.",
+      "name": "Adınız",
+      "email": "E-posta",
+      "message": "Mesajınız",
+      "send": "Gönder",
+      "sending": "Gönderiliyor…",
+      "success": "Mesajınız gönderildi! En kısa sürede size döneceğiz.",
+      "error": "Gönderilemedi. Lütfen tekrar deneyin."
+    }
+  },
+  "enabizGuide": {
+    "title": "e-Nabız Chrome Eklentisi Rehberi",
+    "subtitle": "e-Nabız'daki tahlil sonuçlarınızı ViziAI'a aktarmak için kurulum rehberi.",
+    "metaDescription": "e-Nabız'daki tüm tahlil geçmişinizi ViziAI'a aktarın. Yılların kan tahlili verilerini grafiklerle görün, trendleri takip edin, aile profillerini yönetin.",
+    "desktopOnly": "Chrome eklentileri sadece masaüstü Chrome ile çalışır. Mobil cihazlarda çalışmaz. İşlemi bir bilgisayardan yaptıktan sonra değerlerinizi mobil cihazlardan görüntüleyebilirsiniz.",
+    "steps": {
+      "step1": {
+        "title": "Eklentiyi yükleyin",
+        "desc": "<cws>Chrome Web Mağazası</cws>'ndan ViziAI e-Nabız eklentisini yükleyin."
+      },
+      "step2": {
+        "title": "API anahtarı oluşturun",
+        "desc": "<apikeys>viziai.app → Ayarlar → API Anahtarları</apikeys> sayfasından bir anahtar oluşturun. Birden fazla profiliniz varsa doğru profili seçtiğinizden emin olun — bu anahtar ile aktarılan tüm raporlar bu profile kaydedilecektir. Farklı profiller için farklı API anahtarları oluşturabilirsiniz."
+      },
+      "step3": {
+        "title": "Anahtarı kopyalayın",
+        "desc": "Oluşturulan anahtarı kopyala butonuyla kopyalayın."
+      },
+      "step4": {
+        "title": "Eklentiye yapıştırın",
+        "desc": "ViziAI eklentisini Chrome'daki eklentiler alanından açın. Açılan ekrana API anahtarınızı yapıştırıp Bağlantıyı Test Et butonuna basın."
+      },
+      "step5": {
+        "title": "e-Nabız'da \"ViziAI'a Gönder\" butonuna tıklayın",
+        "desc": "<enabiz>enabiz.gov.tr</enabiz>'ye giriş yapın ve Tahlillerim sayfasını açın. Her raporun yanında beliren yeşil \"ViziAI'a Gönder\" butonuna tıklayın.",
+        "hint": "Butonu göremiyorsanız API anahtarını eklentiye eklediğinizden emin olun ve sayfayı bir kez yenileyin."
+      },
+      "step6": {
+        "title": "Değerleri kontrol edin ve onaylayın",
+        "desc": "Açılan pencerede tahlil değerlerinizi görüntüleyin. Onayladığınızda veriler profilinize aktarılır."
+      }
+    },
+    "installCta": "Chrome Eklentisini Yükle",
+    "createKeyCta": "API Anahtarı Oluştur"
+  },
+  "blog": {
+    "listTitle": "Kan Tahlili Rehberleri ve Sağlık Yazıları | ViziAI",
+    "listDescription": "Kan tahlili sonuçlarını anlama, e-Nabız aktarımı ve yurt dışı tahlil karşılaştırması rehberleri. PDF raporlarınızı yapay zeka ile analiz edin.",
+    "listHeading": "Blog",
+    "listEmpty": "Henüz yazı yayınlanmadı.",
+    "back": "Blog'a dön",
+    "ctaHeading": "İlk kan testini ücretsiz yükle",
+    "ctaButton": "Ücretsiz başla",
+    "ctaDesc": "ViziAI ile kan testi sonuçlarını takip etmeye hemen başlayın.",
+    "by": "Yazan:",
+    "articlesBy": "{author} tarafından yazılar",
+    "tocLabel": "İçindekiler",
+    "allPosts": "Tüm yazılar",
+    "filterByTag": "Etikete göre filtrele",
+    "alsoIn": "Diğer dillerde:",
+    "privacyLink": "Gizlilik Politikası"
+  },
+  "seo": {
+    "siteTitle": "ViziAI",
+    "titleTemplate": "{page} | ViziAI",
+    "defaultDescription": "Kan testi sonuçlarınızı yükleyin ve yapay zeka destekli analizlerle görsel sağlık bilgileri edinin. Zaman içindeki değişimleri takip edin.",
+    "landingTitle": "Kan Tahlili Sonuçlarınızı Takip Edin, Değerleri Anlayın",
+    "landingDescription": "Kan tahlili raporlarınızı PDF olarak yükleyin. ViziAI yapay zeka ile değerlerinizi analiz eder, sonuçlarınızı grafiklerle takip etmenizi sağlar.",
+    "ogImageAlt": "ViziAI — Yapay Zeka ile Kan Tahlili Takibi"
+  },
+  "api": {
+    "profileNotFound": "Profil bulunamadı",
+    "profileDeleteFailed": "Profil silinemedi",
+    "profileCreateFailed": "Profil oluşturulurken bir hata oluştu. Lütfen tekrar deneyin.",
+    "noProfileAccess": "Bu profile erişiminiz yok",
+    "ownerCannotLeave": "Profil sahibi profilden ayrılamaz",
+    "leaveFailed": "Profilden ayrılınamadı",
+    "cannotChangeOwnAccess": "Kendi erişim seviyenizi değiştiremezsiniz",
+    "invalidAccessLevel": "Erişim seviyesi 'viewer' veya 'editor' olmalı",
+    "userAccessNotFound": "Kullanıcı erişimi bulunamadı",
+    "accessUpdateFailed": "Erişim seviyesi güncellenemedi",
+    "cannotRemoveOwnAccess": "Kendi erişiminizi kaldıramazsınız",
+    "accessRemoveFailed": "Erişim kaldırılamadı",
+    "invalidEmail": "Geçersiz e-posta adresi",
+    "userAlreadyHasAccess": "Bu kullanıcının zaten erişimi var",
+    "inviteAlreadyPending": "Bu e-posta için bekleyen bir davet zaten var",
+    "inviteCreateFailed": "Davet oluşturulamadı",
+    "onlyPdf": "Sadece PDF dosyaları kabul edilir",
+    "invalidPdf": "Geçersiz PDF dosyası",
+    "fileAlreadyUploaded": "Bu dosya zaten yüklenmiş",
+    "reportCapReached": "Bu profil ücretsiz plan sınırına ulaştı ({max} rapor)",
+    "inviteNotFound": "Davet bulunamadı",
+    "inviteInfoFailed": "Davet bilgileri alınamadı",
+    "inviteCancelled": "Bu davet iptal edilmiş",
+    "inviteAlreadyUsed": "Bu davet zaten kullanılmış",
+    "inviteExpired": "Davet süresi dolmuş",
+    "emailMismatch": "E-posta uyuşmuyor",
+    "inviteNotFoundOrProcessed": "Davet bulunamadı veya zaten işlenmiş"
+  }
+}

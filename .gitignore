@@ -1,0 +1,46 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Supabase local files
+supabase/.temp/
+
+# Local data/artifacts
+downloads/
+*.pdf
+!evals/test-cases/**/input.pdf
+*.labs.json
+data_backup.json
+
+# Secrets/tokens
+.env
+secrets/
+token_*.json
+*client_secret*.json
+*service_account*.json
+*.pickle
+
+# Config & secrets
+src/config.py
+config.py
+config/
+.env
+.env.local
+.env.*.local
+!.env.example
+secrets/
+token_*.json
+*client_secret*.json
+*service_account*.json
+.env.neon
+.env.test
+.obsidian/
+.vercel
+.env.prod
+test-results/

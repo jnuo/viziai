@@ -1,0 +1,757 @@
+{
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "change": "Cambiar",
+    "ok": "Aceptar",
+    "back": "Volver",
+    "confirm": "Confirmar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "errorOccurred": "Se ha producido un error",
+    "errorRetry": "Se ha producido un error. Por favor, vuelva a intentarlo.",
+    "somethingWentWrong": "Algo ha salido mal",
+    "errorLogged": "Error registrado. Por favor, vuelva a intentarlo.",
+    "deleting": "Eliminando...",
+    "deleteFailed": "Error al eliminar",
+    "saveFailed": "Error al guardar",
+    "updated": "Actualizado",
+    "recordDeleted": "Registro eliminado",
+    "confirmDelete": "¿Eliminar?",
+    "yesDelete": "Sí, Eliminar",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "redirecting": "Redirigiendo…",
+    "creating": "Creando…",
+    "profile": "Perfil",
+    "selectProfile": "Seleccionar perfil",
+    "low": "Bajo",
+    "high": "Alto",
+    "normal": "Normal",
+    "highNormal": "Normal Alto",
+    "ascending": "ascendente",
+    "descending": "descendente",
+    "justNow": "Ahora mismo",
+    "yesterday": "Ayer",
+    "hoursAgo": "Hace {count}h",
+    "copyright": "© 2026 ViziAI. Todos los derechos reservados.",
+    "privacyLink": "Política de Privacidad",
+    "faqLink": "Preguntas Frecuentes",
+    "enabizGuideLink": "Guía e-Nabız",
+    "blog": "Blog",
+    "toggleTheme": "Cambiar tema",
+    "accessLevel": {
+      "owner": "Propietario",
+      "editor": "Editor",
+      "viewer": "Visor"
+    },
+    "footerProduct": "Producto",
+    "footerSupport": "Soporte",
+    "footerPreferences": "Idioma y Tema"
+  },
+  "pages": {
+    "landing": {
+      "heroTitle": "Por fin entiende qué está cambiando en tus análisis de sangre",
+      "heroDescription": "Sube tus PDF de laboratorio. Ve tus valores a lo largo del tiempo. Comparte con tu familia.",
+      "getStartedFree": "Empezar Gratis",
+      "benefits": {
+        "uploadPdf": "Sube cualquier PDF de laboratorio",
+        "uploadPdfDesc": "Lee e interpreta resultados de laboratorio en cualquier idioma. Incluso documentos escaneados.",
+        "seeTrends": "Ve tendencias a lo largo del tiempo",
+        "seeTrendsDesc": "Observa fácilmente cómo cambian con el tiempo las métricas que te importan.",
+        "familyProfiles": "Perfiles familiares",
+        "familyProfilesDesc": "Comparte tu perfil con tu pareja. Crea un perfil para tu padre, compártelo con tus hermanos."
+      },
+      "enabiz": {
+        "badge": "Para Usuarios en Turquía",
+        "title": "Integración con e-Nabız",
+        "description": "Importa todos tus resultados de e-Nabız directamente con nuestra extensión de Chrome — sin procesamiento de IA, sin descargar PDFs. Un clic.",
+        "cta": "Instalar Extensión de Chrome",
+        "howItWorks": "¿Cómo funciona?"
+      },
+      "track": {
+        "badge": "Seguimiento de tendencias",
+        "title": "Observa cómo cambian tus valores con el tiempo",
+        "description": "Cada informe que subes se agrega a tus gráficos. Ve los cambios de un vistazo.",
+        "imageAlt": "Panel de ViziAI mostrando gráficos de tendencias de análisis de sangre",
+        "features": {
+          "autoUpdate": "Los gráficos se actualizan automáticamente con cada informe que subes",
+          "atAGlance": "Normal, alto o bajo — entiende de un vistazo con colores",
+          "familyTrends": "Sigue las tendencias de cada familiar por separado"
+        }
+      },
+      "security": {
+        "title": "Tus datos están seguros",
+        "euServers": {
+          "title": "Servidores en la UE",
+          "description": "Tus datos se almacenan en Frankfurt, Alemania. Cumple con el RGPD."
+        },
+        "noPasswords": {
+          "title": "Sin contraseñas",
+          "description": "Inicio de sesión solo con Google. Sin contraseñas en nuestro sistema."
+        },
+        "encrypted": {
+          "title": "Comunicación cifrada",
+          "description": "Todos los datos se cifran en tránsito (HTTPS)."
+        },
+        "rightToDelete": {
+          "title": "Derecho a eliminar",
+          "description": "Elimina todos tus datos cuando quieras."
+        }
+      },
+      "trust": {
+        "encrypted": "Cifrado",
+        "private": "Privado",
+        "free": "Gratis"
+      },
+      "faq": {
+        "title": "Preguntas Frecuentes"
+      },
+      "finalCta": {
+        "title": "Empieza a controlar tu salud hoy",
+        "subtitle": "Gratis para siempre. Sin tarjeta de crédito."
+      }
+    },
+    "login": {
+      "testResults": "Resultados de Análisis",
+      "signInWithGoogle": "Iniciar sesión con Google",
+      "signingIn": "Iniciando sesión…",
+      "accessDenied": "No tiene permiso para iniciar sesión con esta dirección de correo electrónico.",
+      "loginError": "Se ha producido un error al iniciar sesión",
+      "termsAgreement": "Al iniciar sesión, acepta nuestros Términos de Servicio y Política de Privacidad."
+    },
+    "upload": {
+      "title": "Subir Informe de Análisis",
+      "selectPdf": "Seleccionar archivo PDF",
+      "testDate": "Fecha del Análisis",
+      "metricName": "Nombre de la métrica",
+      "value": "Valor",
+      "deleteMetric": "Eliminar métrica",
+      "reviewTitle": "Revisar Resultados",
+      "confirmSave": "Confirmar y Guardar",
+      "resultsAdded": "Resultados de análisis añadidos a su perfil",
+      "selectProfile": "Por favor, seleccione un perfil",
+      "onlyPdf": "Solo se aceptan archivos PDF",
+      "uploadFailed": "Error al subir",
+      "extractionFailed": "Error al extraer datos",
+      "dataLoadFailed": "Error al cargar datos",
+      "confirmFailed": "Error al confirmar",
+      "timeout": "No se pudo completar en 5 minutos. Por favor, vuelva a intentarlo.",
+      "dropHere": "Suelte el archivo PDF aquí",
+      "dragOrClick": "Arrastre el archivo PDF o haga clic para seleccionar",
+      "uploading": "Subiendo archivo…",
+      "metrics": "Métricas ({count})",
+      "metric": "Métrica",
+      "unit": "Unidad",
+      "refMin": "Ref Mín",
+      "refMax": "Ref Máx",
+      "refMinAria": "Referencia mínima",
+      "refMaxAria": "Referencia máxima",
+      "refPrefix": "Ref:",
+      "willBeAddedAs": "se añadirá como",
+      "willStayAs": "se mantendrá como",
+      "convertUnit": "Convertir unidad",
+      "willConvertTo": "se guardará como",
+      "willKeepOriginal": "se mantendrá original",
+      "saving": "Guardando…",
+      "savedSuccessfully": "Guardado Correctamente",
+      "uploadAnother": "Subir Otro Archivo",
+      "goToDashboard": "Ir al Panel",
+      "uploadNewFile": "Subir Nuevo Archivo",
+      "alreadyUploaded": "Este archivo ya ha sido subido: {date}",
+      "reportCapReached": "Límite de informes alcanzado",
+      "reportCapDescription": "Este perfil ha alcanzado el límite del plan gratuito de {max} informes. Plan Pro próximamente.",
+      "orImportFromEnabiz": "o importar desde e-Nabız",
+      "enabizImportTitle": "Importar desde e-Nabız",
+      "enabizImportDescription": "Importe sus resultados de laboratorio de e-Nabız a ViziAI con un clic usando la extensión de Chrome.",
+      "enabizStep1": "Instala la extensión desde Chrome Web Store",
+      "enabizStep2": "Crea una clave en Ajustes → Claves API",
+      "enabizStep3": "En enabiz.gov.tr → Tahlillerim, haz clic en \"Enviar a ViziAI\"",
+      "installExtension": "Instalar extensión de Chrome",
+      "createApiKey": "Crear clave API",
+      "setupGuideLink": "¿Cómo configurar?"
+    },
+    "enabizImport": {
+      "reviewTitle": "Revisar importación de e-Nabız",
+      "testDate": "Fecha del análisis",
+      "metricName": "Nombre de la métrica",
+      "value": "Valor",
+      "unit": "Unidad",
+      "refMin": "Ref Mín",
+      "refMax": "Ref Máx",
+      "refMinAria": "Referencia mínima",
+      "refMaxAria": "Referencia máxima",
+      "refPrefix": "Ref:",
+      "metric": "Métrica",
+      "metrics": "Métricas ({count})",
+      "deleteMetric": "Eliminar métrica",
+      "willBeAddedAs": "se añadirá como",
+      "willStayAs": "se mantendrá como",
+      "convertUnit": "Convertir unidad",
+      "willConvertTo": "se guardará como",
+      "willKeepOriginal": "se mantendrá original",
+      "confirmSave": "Confirmar y guardar",
+      "confirmFailed": "Error al confirmar",
+      "skipImport": "Omitir",
+      "savedSuccessfully": "Guardado correctamente",
+      "resultsAdded": "Resultados importados desde e-Nabız",
+      "goToDashboard": "Ir al panel",
+      "loadFailed": "Error al cargar los datos de importación",
+      "alreadyProcessed": "Importación ya procesada",
+      "alreadyProcessedDescription": "Esta importación ya ha sido confirmada o ha expirado.",
+      "collision": {
+        "title": "Se encontró un informe existente para esta fecha",
+        "highSimilarity": "Parece el mismo informe que ya está en tu perfil. Probablemente un duplicado.",
+        "lowSimilarity": "Existe un informe diferente para la misma fecha. Puede ser un tipo de prueba diferente.",
+        "overlapInfo": "{similarity}% similar — {overlapping} métricas coincidentes de {existingCount} existentes / {newCount} nuevas (fuente: {source})",
+        "skip": "Omitir importación",
+        "skipDescription": "No importar este informe — es un duplicado.",
+        "overwrite": "Sobrescribir existente",
+        "overwriteDescription": "Reemplazar las métricas del informe existente con estos nuevos valores.",
+        "createSeparate": "Crear informe separado",
+        "createSeparateDescription": "Mantener ambos informes. Este es un tipo de prueba diferente para la misma fecha.",
+        "selectAction": "¿Cómo quieres gestionar esto?",
+        "recommendSkip": "Estos valores son casi idénticos al informe existente. Recomendamos omitir.",
+        "recommendSeparate": "Los valores difieren — probablemente un tipo de prueba diferente. Guarde como informe separado.",
+        "existing": "Existente",
+        "new": "Nuevo"
+      },
+      "importingToProfile": "Estos resultados se añadirán al perfil de {profileName}"
+    },
+    "dashboard": {
+      "loadingData": "Cargando datos…",
+      "metricOrderFailed": "Error al cargar el orden de métricas.",
+      "sortSaveFailed": "Error al guardar el orden. Por favor, vuelva a intentarlo.",
+      "sortReset": "Orden restablecido al predeterminado.",
+      "sortResetFailed": "Error al restablecer el orden. Por favor, vuelva a intentarlo.",
+      "moveTopFailed": "Error al mover la métrica arriba. Por favor, vuelva a intentarlo.",
+      "clearSearch": "Limpiar búsqueda",
+      "closeSearch": "Cerrar búsqueda",
+      "resizeMetricGrid": "Redimensionar área de métricas",
+      "values": "Valores",
+      "lastValue": "Último",
+      "lastValueShort": "Últ.",
+      "average": "Promedio",
+      "averageShort": "Prom.",
+      "all": "Todo",
+      "last90": "Últimos 90 días",
+      "last30": "Últimos 30 días",
+      "last15": "Últimos 15 días",
+      "search": "Buscar",
+      "searchPlaceholder": "Buscar…",
+      "searchMetric": "Buscar métricas",
+      "sort": "Ordenar",
+      "sortTitle": "Ordenar Métricas",
+      "sortDescription": "Arrastre las métricas para cambiar el orden",
+      "resetDefault": "Restablecer Predeterminado",
+      "sendToTop": "Enviar arriba",
+      "details": "Detalles",
+      "refRange": "Rango de referencia",
+      "minimum": "Mínimo",
+      "maximum": "Máximo",
+      "status": "Estado",
+      "noData": "Sin datos",
+      "nValues": "{count} valores",
+      "weight": "Peso",
+      "bpSystolic": "Tensión Arterial (Sistólica)",
+      "bpDiastolic": "Tensión Arterial (Diastólica)",
+      "dataLoadFailed": "Error al cargar datos"
+    },
+    "settings": {
+      "testReports": "Informes de Análisis",
+      "weight": "Peso",
+      "bloodPressure": "Tensión Arterial",
+      "uploadDate": "Fecha de Subida",
+      "testDate": "Fecha del Análisis",
+      "noTestDate": "Sin fecha de análisis",
+      "filesLoadFailed": "Error al cargar archivos",
+      "filesLoadError": "Se ha producido un error al cargar los archivos",
+      "deletionFailed": "Error al eliminar",
+      "fileNotFound": "Archivo no encontrado",
+      "fileDetailsFailed": "Error al cargar detalles del archivo",
+      "valueRequired": "El valor no puede estar vacío",
+      "metricUpdated": "Métrica actualizada",
+      "uploadedFiles": "Archivos Subidos",
+      "fileName": "Nombre del Archivo",
+      "metricCount": "Métrica",
+      "viewValues": "Ver Valores",
+      "metricsWillBeDeleted": "Se eliminarán {count} métricas.",
+      "fileDeleted": "Archivo eliminado",
+      "fileDeleteError": "Error al eliminar archivo",
+      "noFilesYet": "Aún no se han subido archivos.",
+      "testPrefix": "Análisis:",
+      "testName": "Nombre del Test",
+      "reference": "Referencia",
+      "noMetricsFound": "No se encontraron métricas en este archivo.",
+      "testDateLabel": "Fecha del análisis: {date}",
+      "refMinLabel": "Ref. Mín",
+      "refMaxLabel": "Ref. Máx",
+      "refPrefix": "Ref:",
+      "unsorted": "sin ordenar",
+      "actions": "Acciones"
+    },
+    "preferences": {
+      "title": "Configuración",
+      "account": "Cuenta",
+      "displayName": "Nombre para Mostrar",
+      "displayNamePlaceholder": "Tu nombre",
+      "displayNameHint": "Así aparece tu nombre en los perfiles compartidos.",
+      "email": "Correo electrónico",
+      "emailHint": "Gestionado por tu cuenta de Google. No se puede cambiar aquí.",
+      "language": "Idioma",
+      "languageLabel": "Idioma de la Interfaz",
+      "languageHint": "Cambia el idioma en todos los dispositivos al iniciar sesión.",
+      "timezone": "Zona Horaria",
+      "timezoneLabel": "Tu Zona Horaria",
+      "timezoneHint": "Se usa para mostrar fechas y horas.",
+      "theme": "Apariencia",
+      "themeLabel": "Tema",
+      "themeSystem": "Predeterminado del Sistema",
+      "themeLight": "Claro",
+      "themeDark": "Oscuro",
+      "themeHint": "Se sincroniza entre dispositivos al iniciar sesión."
+    },
+    "access": {
+      "profileDescription": "Suba resultados de análisis y controle los cambios a lo largo del tiempo.",
+      "createProfile": "Crear Nuevo Perfil",
+      "leaveProfile": "Abandonar Perfil",
+      "deleteProfile": "Eliminar Perfil",
+      "accessManagement": "Gestión de Acceso",
+      "noProfilesYet": "Aún no tiene perfiles",
+      "createProfileDescription": "Cree un nuevo perfil para la persona que desea controlar. Suba resultados de análisis y controle los cambios a lo largo del tiempo.",
+      "membersWithAccess": "Miembros con Acceso",
+      "leaveConfirm": "¿Está seguro de que desea abandonar este perfil? Se necesitará una nueva invitación para recuperar el acceso.",
+      "yesLeave": "Sí, Abandonar",
+      "invite": "Invitar",
+      "pendingInvites": "Invitaciones Pendientes",
+      "notYetJoined": "Aún No Se Ha Unido",
+      "deleteConfirm": "¿Está seguro de que desea eliminar este perfil? Esta acción no se puede deshacer.",
+      "deleteDataTitle": "Datos que se eliminarán:",
+      "deleteReportCount": "{count} informes de análisis",
+      "deleteBpCount": "{count} registros de tensión arterial",
+      "deleteWeightCount": "{count} registros de peso",
+      "deleteSharedWarning": "Este perfil se comparte con {count} personas. Perderán el acceso:",
+      "removeMember": "Eliminar miembro",
+      "removeConfirmText": "{name} ya no tendrá acceso a este perfil.",
+      "removeConfirm": "Eliminar",
+      "copyLink": "Copiar enlace",
+      "revokeInvite": "Revocar invitación",
+      "revokeInviteConfirm": "La invitación para {email} será revocada. No podrán usar el enlace de invitación.",
+      "removeAllowedEmail": "Eliminar",
+      "removeAllowedEmailConfirm": "{email} ya no podrá acceder a este perfil, aunque se registre.",
+      "pending": "Pendiente",
+      "accountNotCreated": "Cuenta no creada",
+      "awaitingRegistration": "Esperando Registro"
+    },
+    "onboarding": {
+      "visualize": "Visualice sus resultados de análisis y controle las tendencias de su salud.",
+      "createProfileTitle": "Crear un Perfil",
+      "addProfile": "Añadir Nuevo Perfil",
+      "profileNameLabel": "Nombre del Perfil",
+      "profileNamePlaceholder": "ej: Juan G.",
+      "profileNameRequired": "El nombre del perfil es obligatorio",
+      "profileCreated": "Perfil Creado",
+      "profileCreateFailed": "Error al crear perfil",
+      "enterPersonName": "Introduzca el nombre de la persona cuyos resultados de análisis desea controlar",
+      "welcomeTitle": "Bienvenido a ViziAI",
+      "step1Title": "Crear un perfil",
+      "step1Description": "Para usted o miembros de su familia",
+      "step2Title": "Subir PDF",
+      "step2Description": "La IA analiza automáticamente sus informes de análisis",
+      "step3Title": "Controlar tendencias",
+      "step3Description": "Visualice los cambios a lo largo del tiempo",
+      "getStarted": "Empezar",
+      "nameHint": "Este nombre solo es visible para usted y puede cambiarlo en cualquier momento",
+      "uploadPromptDescription": "Ahora puede subir su primer informe de análisis",
+      "uploadPdf": "Subir PDF",
+      "dropHere": "Suelte el archivo PDF aquí",
+      "dragOrClick": "Arrastre y suelte o haga clic para seleccionar",
+      "skipForNow": "Saltar por Ahora"
+    },
+    "apiKeys": {
+      "title": "Claves API",
+      "createKey": "Crear Clave",
+      "createKeyTitle": "Crear Clave API",
+      "keyNameLabel": "Nombre de la Clave",
+      "noKeys": "Aún no hay claves API",
+      "noKeysDescription": "Crea una clave API para conectar la extensión de Chrome e-Nabız a tu perfil.",
+      "extensionTitle": "Extensión Chrome e-Nabız",
+      "extensionDescription": "Importa resultados de laboratorio directamente desde e-Nabız a ViziAI — sin necesidad de subir PDF. Solo Chrome de escritorio.",
+      "guideLink": "Guía de Instalación",
+      "lastUsed": "Último uso",
+      "revokeKey": "Revocar clave",
+      "confirmRevoke": "Revocar",
+      "revoked": "Revocada",
+      "revokedKeys": "Claves Revocadas",
+      "keyWarning": "Copia esta clave ahora. No podrás verla de nuevo.",
+      "done": "Listo"
+    },
+    "invite": {
+      "profileInvite": "Invitación de Perfil",
+      "inviteNotFound": "Invitación No Encontrada",
+      "linkInvalid": "Este enlace no es válido.",
+      "inviteCancelled": "Invitación Cancelada",
+      "inviteAlreadyUsed": "Invitación Ya Utilizada",
+      "inviteAlreadyAccepted": "Esta invitación ya ha sido aceptada.",
+      "inviteExpired": "Invitación Expirada",
+      "inviteLoadError": "Se ha producido un error al cargar los detalles de la invitación.",
+      "accessGranted": "Acceso Concedido",
+      "inviteLink": "Enlace de Invitación",
+      "now": "ahora",
+      "revokedDescription": "La invitación de acceso al perfil {profileName} ha sido revocada.",
+      "expiredDescription": "La invitación de acceso al perfil {profileName} ha expirado.",
+      "invitedToProfile": "Ha sido invitado al siguiente perfil:",
+      "accessLevelLabel": "Nivel de acceso:",
+      "emailMismatchTitle": "La dirección de correo no coincide",
+      "emailMismatchDescription": "Esta invitación fue enviada a {email}.",
+      "loggedInAs": "Actualmente ha iniciado sesión como {email}.",
+      "acceptInvite": "Aceptar Invitación",
+      "claimFailed": "No se pudo aceptar la invitación"
+    }
+  },
+  "components": {
+    "header": {
+      "mainNav": "Navegación principal",
+      "home": "ViziAI - Inicio",
+      "testReports": "Informes de Análisis",
+      "add": "Añadir",
+      "addBP": "Añadir Tensión Arterial",
+      "addWeight": "Añadir Peso",
+      "uploadReport": "Subir Informe",
+      "userMenu": "Menú de usuario",
+      "profiles": "Perfiles",
+      "lightTheme": "Tema Claro",
+      "darkTheme": "Tema Oscuro",
+      "logout": "Cerrar Sesión",
+      "login": "Iniciar Sesión",
+      "settings": "Configuración",
+      "changeLanguage": "Cambiar idioma",
+      "apiKeys": "Claves API"
+    },
+    "extraction": {
+      "readingPdf": "Leyendo PDF…",
+      "scanningPages": "Escaneando páginas…",
+      "findingValues": "Buscando valores de análisis…",
+      "checkingRanges": "Comprobando rangos de referencia…",
+      "normalizingNames": "Normalizando nombres de métricas…",
+      "structuringData": "Estructurando datos…",
+      "aiAnalyzing": "IA Analizando"
+    },
+    "emptyState": {
+      "noReports": "Aún no hay informes de análisis",
+      "startByUploading": "Empiece subiendo su primer informe.",
+      "startByUploadingFor": "— empiece subiendo su primer informe de análisis.",
+      "aiExtracts": "Nuestro sistema con IA extrae automáticamente los datos de los PDF.",
+      "uploadFirst": "Subir Primer Análisis"
+    },
+    "onboardingChecklist": {
+      "title": "Primeros Pasos",
+      "subtitle": "Complete estos pasos para aprovechar ViziAI al máximo.",
+      "uploadReports": "Subir informes ({count}/3)",
+      "logWeight": "Registrar peso",
+      "logBloodPressure": "Registrar presión arterial",
+      "uploadNext": "Subir Siguiente Informe"
+    },
+    "ghostedChart": {
+      "needMoreData": "Suba otro informe para ver tendencias a lo largo del tiempo.",
+      "uploadAnother": "Subir Informe"
+    },
+    "profileSwitcher": {
+      "selectProfile": "Seleccionar Perfil",
+      "addProfile": "Añadir Nuevo Perfil",
+      "reportCount": "{count}/{max} informes"
+    },
+    "inviteModal": {
+      "sendFailed": "Error al enviar invitación",
+      "inviteTitle": "{profileName} — Invitar",
+      "knownUsers": "Usuarios Conocidos",
+      "orEnterEmail": "O introduzca un correo",
+      "emailLabel": "Correo electrónico",
+      "accessLevelLabel": "Nivel de Acceso",
+      "invite": "Invitar",
+      "shareLink": "Comparta este enlace con la persona invitada:",
+      "shareOnWhatsApp": "Compartir por WhatsApp",
+      "whatsAppMessage": "Quiero compartir el perfil {profileName} contigo. Puedes acceder con este enlace: {url}",
+      "directAccessGranted": "{name} ahora puede acceder al perfil {profileName}. Le enviamos un correo para informarle.",
+      "directWhatsAppHint": "También puedes avisarle por WhatsApp:",
+      "directWhatsApp": "Avisar por WhatsApp",
+      "whatsAppMessageDirect": "Compartí el perfil {profileName} contigo en ViziAI. Inicia sesión en {url} para ver los valores.",
+      "pickContact": "Elegir de Contactos",
+      "emailSent": "Correo de invitación enviado a {email}",
+      "inviteSentTitle": "Invitación Enviada",
+      "inviteSentBody": "Enviamos un correo de invitación a {email}. Tendrá acceso una vez que se registre. La invitación expira en 30 días.",
+      "shareAlternative": "También puedes compartirlo por WhatsApp:",
+      "linkDisclaimer": "Este enlace no es público. Solo los usuarios que inicien sesión con {email} podrán acceder a este perfil."
+    },
+    "metricChart": {
+      "removeChart": "Eliminar gráfico",
+      "noData": "No se encontraron datos",
+      "noValue": "Sin datos",
+      "range": "Rango",
+      "refMin": "Mín",
+      "refMax": "Máx"
+    },
+    "notification": {
+      "viewProfiles": "Ver Perfiles",
+      "someone": "Alguien",
+      "addedToProfile": "{grantor} le ha añadido a {profileName} como {level}."
+    }
+  },
+  "tracking": {
+    "systolicFriendly": "Tensión Arterial Sistólica",
+    "diastolicFriendly": "Tensión Arterial Diastólica",
+    "pulse": "Pulso",
+    "weightPlaceholder": "Por la mañana, en ayunas…",
+    "dataLoadFailed": "Error al cargar datos",
+    "dataLoadError": "Se ha producido un error al cargar los datos",
+    "validWeight": "Introduzca un peso válido (1-500)",
+    "validBP": "Introduzca valores de tensión arterial válidos",
+    "validPulse": "Introduzca un pulso válido (20-250)",
+    "registrationFailed": "Error en el registro",
+    "profilesLoadFailed": "Error al cargar perfiles",
+    "addBPTitle": "Añadir Tensión Arterial",
+    "addWeightTitle": "Añadir Peso",
+    "bpSaved": "Tensión arterial guardada",
+    "addingMeasurementFor": "Añadiendo medición para {profileName}",
+    "systolicUpper": "Sistólica (alta)",
+    "diastolicLower": "Diastólica (baja)",
+    "pulseOptional": "Pulso (opcional)",
+    "existingEntryWarning": "Ya existe un registro hoy ({values} a las {time}). ¿Desea reemplazarlo?",
+    "recentMeasurements": "Mediciones recientes",
+    "date": "Fecha",
+    "weightKgLabel": "Peso (kg)",
+    "note": "Nota",
+    "actions": "Acciones",
+    "noRecords": "Aún no hay registros.",
+    "systolicDiastolic": "Sistólica/Diastólica",
+    "systolic": "Sistólica",
+    "diastolic": "Diastólica",
+    "replace": "Reemplazar",
+    "weightLabel": "Peso",
+    "weightSaved": "Peso guardado",
+    "kgFromLast": "{diff} kg desde la última medición",
+    "noteOptional": "Nota (opcional)",
+    "existingWeightWarning": "Ya existe un registro hoy ({weight} kg a las {time}). ¿Desea reemplazarlo?"
+  },
+  "privacy": {
+    "title": "Política de Privacidad",
+    "lastUpdated": "Última actualización: 28 de febrero de 2026",
+    "intro": "ViziAI se toma tu privacidad en serio. Esta política explica qué datos recopilamos, cómo los usamos y cuáles son tus derechos. Lo mantenemos simple y transparente.",
+    "dataCollection": {
+      "title": "Qué Recopilamos",
+      "description": "Cuando usas ViziAI, recopilamos:",
+      "items": {
+        "account": "Tu correo electrónico y nombre de cuenta de Google (para autenticación)",
+        "bloodTests": "Archivos PDF de análisis de sangre que subes (almacenados temporalmente durante el procesamiento)",
+        "labValues": "Valores de laboratorio extraídos, nombres de métricas y rangos de referencia",
+        "tracking": "Datos de seguimiento de salud que ingresas manualmente (peso, presión arterial)",
+        "usage": "Analíticas básicas de uso (visitas a páginas, uso de funciones) mediante Google Analytics"
+      }
+    },
+    "dataStorage": {
+      "title": "Cómo Almacenamos tus Datos",
+      "description": "Tus datos se almacenan de forma segura en una base de datos Neon Postgres. Los archivos PDF se almacenan temporalmente en Vercel Blob durante el procesamiento y se eliminan después de completar la extracción. Todas las conexiones utilizan cifrado HTTPS."
+    },
+    "aiProcessing": {
+      "title": "Procesamiento con IA",
+      "description": "Cuando subes un PDF de análisis de sangre, usamos la API de OpenAI para extraer los valores de laboratorio del documento. El contenido del PDF se envía a OpenAI para su procesamiento y está sujeto a las políticas de uso de datos de OpenAI. No usamos tus datos de salud para entrenar modelos de IA."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "description": "Usamos cookies esenciales para la autenticación (mantener tu sesión activa) y una cookie de preferencia de idioma (recordar tu elección de idioma). Google Analytics usa cookies para estadísticas de uso anónimas. No usamos cookies de publicidad ni de seguimiento."
+    },
+    "gdpr": {
+      "title": "Tus Derechos",
+      "description": "Tienes derecho a:",
+      "items": {
+        "access": "Acceder a todos los datos que almacenamos sobre ti",
+        "export": "Exportar tus datos en un formato estándar",
+        "delete": "Solicitar la eliminación de tu cuenta y todos los datos asociados",
+        "correct": "Corregir cualquier dato inexacto",
+        "withdraw": "Retirar el consentimiento y dejar de usar el servicio en cualquier momento"
+      }
+    },
+    "dataDeletion": {
+      "title": "Eliminación de Datos",
+      "description": "Puedes eliminar informes individuales, perfiles o toda tu cuenta desde la página de Configuración. Cuando eliminas datos, se borran permanentemente de nuestra base de datos. No hay recuperación posible."
+    },
+    "contact": {
+      "title": "Contacto",
+      "description": "Para consultas de privacidad o solicitudes de datos, contáctanos en:",
+      "email": "privacy@viziai.app"
+    }
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber sobre ViziAI",
+    "metaDescription": "Cómo funciona ViziAI, cómo subir resultados de laboratorio, importar desde e-Nabız, seguir tendencias y gestionar perfiles familiares.",
+    "questions": {
+      "whatIsViziAI": {
+        "q": "¿Qué es ViziAI?",
+        "a": "ViziAI es una plataforma de seguimiento de salud que te permite subir resultados de análisis de sangre en PDF y analizarlos con IA. Sigue tus valores a lo largo del tiempo con gráficos visuales y gestiona los resultados de familiares en perfiles separados."
+      },
+      "noMedicalAdvice": {
+        "q": "¿ViziAI interpreta mis resultados o diagnostica enfermedades?",
+        "a": "No. ViziAI solo organiza tus resultados de laboratorio — reúne informes de diferentes idiomas y laboratorios en un solo lugar, empareja los nombres de las métricas y muestra tus tendencias a lo largo del tiempo. No proporciona ninguna interpretación médica, diagnóstico ni recomendación de tratamiento. Siempre consulta tus resultados con tu médico."
+      },
+      "howToUpload": {
+        "q": "¿Cómo subo mis resultados de análisis?",
+        "a": "Haz clic en \"Subir Informe\" desde el panel y arrastra y suelta tu archivo PDF. Nuestra IA lee el PDF y extrae automáticamente los nombres de métricas, valores y rangos de referencia. Revisa y confirma los resultados, y se guardarán en tu perfil."
+      },
+      "enabizImport": {
+        "q": "¿Puedo importar desde e-Nabız?",
+        "a": "¡Sí! Instala nuestra <cws>extensión de Chrome</cws>, crea una clave API y pégala en la extensión. Luego ve a la página Tahlillerim en enabiz.gov.tr y haz clic en \"Enviar a ViziAI\" para transferir tus resultados con un solo clic. Consulta nuestra <guide>guía de configuración</guide> para instrucciones paso a paso."
+      },
+      "dataSecure": {
+        "q": "¿Están seguros mis datos?",
+        "a": "Sí. Tus datos se almacenan en una base de datos segura Neon Postgres y todas las conexiones usan cifrado HTTPS. Los PDF subidos se eliminan después del procesamiento. Solo tú y las personas a las que otorgas acceso pueden ver tus datos."
+      },
+      "familyTracking": {
+        "q": "¿Cómo sigo los datos de mis familiares?",
+        "a": "Puedes crear un perfil separado para cada familiar. Comparte perfiles con otros y establece niveles de acceso como propietario, editor o visor."
+      },
+      "isFree": {
+        "q": "¿Es ViziAI gratuito?",
+        "a": "ViziAI es actualmente completamente gratuito. Añadiremos un plan de pago con funciones avanzadas en el futuro, pero siempre habrá un nivel gratuito."
+      },
+      "languages": {
+        "q": "¿Qué idiomas soportan?",
+        "a": "La interfaz de ViziAI soporta turco, inglés, español, alemán, francés y neerlandés. Nuestra IA también puede procesar PDF de laboratorio en los seis idiomas."
+      },
+      "testsAbroad": {
+        "q": "¿Puedo subir análisis hechos en el extranjero?",
+        "a": "¡Sí! Puedes subir informes de laboratorio de cualquier país en los idiomas soportados (turco, inglés, español, alemán, francés, neerlandés). Todos los resultados se unifican en un solo panel."
+      },
+      "afterUpload": {
+        "q": "¿Qué pasa después de subir un PDF?",
+        "a": "Nuestra IA lee tu PDF y extrae cada nombre de métrica, valor y rango de referencia. Puedes revisar, editar y confirmar los resultados en un paso de revisión. Una vez confirmados, los datos se guardan en tu perfil y aparecen en tu panel."
+      },
+      "whoCanSee": {
+        "q": "¿Quién puede ver mis datos?",
+        "a": "Solo tú y las personas a las que otorgas acceso explícitamente a través de la configuración de compartir perfil. Puedes establecer niveles de acceso para cada persona como propietario, editor o visor."
+      },
+      "deleteData": {
+        "q": "¿Puedo eliminar mis datos?",
+        "a": "Sí. Puedes eliminar informes individuales, perfiles o toda tu cuenta desde la página de Configuración. Los datos eliminados se borran permanentemente de la base de datos y no se pueden recuperar."
+      },
+      "colorMeaning": {
+        "q": "¿Qué significan los colores?",
+        "a": "Verde indica que el valor está dentro del rango de referencia. Ámbar señala valores límite. Terracota (marrón anaranjado) significa que el valor está fuera del rango de referencia. Usamos terracota en vez de rojo brillante para evitar alarma innecesaria."
+      },
+      "referenceRanges": {
+        "q": "¿De dónde vienen los rangos de referencia?",
+        "a": "Los rangos de referencia se extraen directamente del PDF que subes — usamos los rangos reales de tu laboratorio. Diferentes laboratorios pueden usar diferentes rangos, y eso es normal."
+      },
+      "mobileApp": {
+        "q": "¿Hay una aplicación móvil?",
+        "a": "ViziAI es actualmente una aplicación web, pero está diseñada para funcionar muy bien en dispositivos móviles. Visita viziai.app desde el navegador de tu teléfono para la experiencia completa."
+      },
+      "chromeExtension": {
+        "q": "¿Cómo funciona la extensión de Chrome?",
+        "a": "Instala nuestra extensión desde <cws>Chrome Web Store</cws>. Crea una clave API en viziai.app y pégala en la ventana de la extensión. Luego en enabiz.gov.tr → Tahlillerim, aparecerá un botón \"Enviar a ViziAI\" junto a cada informe. Un clic transfiere tus resultados. Para instrucciones detalladas, consulta nuestra <guide>guía de configuración</guide>."
+      }
+    },
+    "contact": {
+      "title": "¿Aún tienes preguntas?",
+      "subtitle": "Envíanos un mensaje y te responderemos pronto.",
+      "name": "Tu nombre",
+      "email": "Correo electrónico",
+      "message": "Tu mensaje",
+      "send": "Enviar",
+      "sending": "Enviando…",
+      "success": "¡Mensaje enviado! Te responderemos pronto.",
+      "error": "Error al enviar. Inténtalo de nuevo."
+    }
+  },
+  "enabizGuide": {
+    "title": "Guía de la extensión Chrome e-Nabız",
+    "subtitle": "Configuración paso a paso para importar tus resultados de laboratorio de e-Nabız a ViziAI.",
+    "metaDescription": "Importa todo tu historial de e-Nabız a ViziAI con un clic. Visualiza años de análisis de sangre en gráficos, sigue tendencias y gestiona perfiles familiares.",
+    "desktopOnly": "Las extensiones de Chrome solo funcionan en Chrome de escritorio, no en dispositivos móviles. Después de importar desde un ordenador, puedes ver tus resultados en cualquier dispositivo.",
+    "steps": {
+      "step1": {
+        "title": "Instala la extensión",
+        "desc": "Instala la extensión ViziAI e-Nabız desde <cws>Chrome Web Store</cws>."
+      },
+      "step2": {
+        "title": "Crea una clave API",
+        "desc": "Ve a <apikeys>viziai.app → Ajustes → Claves API</apikeys> y crea una clave. Si tienes varios perfiles, asegúrate de seleccionar el correcto — todos los informes importados con esta clave se guardarán en ese perfil. Puedes crear claves API diferentes para distintos perfiles."
+      },
+      "step3": {
+        "title": "Copia la clave",
+        "desc": "Copia la clave generada con el botón de copiar."
+      },
+      "step4": {
+        "title": "Pégala en la extensión",
+        "desc": "Abre la extensión ViziAI desde el área de extensiones de Chrome. Pega tu clave API y haz clic en Probar Conexión."
+      },
+      "step5": {
+        "title": "Haz clic en \"Enviar a ViziAI\" en e-Nabız",
+        "desc": "Inicia sesión en <enabiz>enabiz.gov.tr</enabiz> y abre la página Tahlillerim (Mis Resultados). Haz clic en el botón verde \"Enviar a ViziAI\" junto a cualquier informe.",
+        "hint": "Si no ves el botón, asegúrate de haber añadido la clave API a la extensión y actualiza la página."
+      },
+      "step6": {
+        "title": "Revisa y confirma",
+        "desc": "Una ventana muestra tus valores de laboratorio. Confirma para importarlos a tu perfil."
+      }
+    },
+    "installCta": "Instalar extensión Chrome",
+    "createKeyCta": "Crear clave API"
+  },
+  "blog": {
+    "listTitle": "Guías de Análisis de Sangre y Salud | ViziAI",
+    "listDescription": "Guías sobre análisis de sangre, importación desde e-Nabız, seguimiento de tendencias de salud y comparación de resultados de laboratorio entre países con IA.",
+    "listHeading": "Blog",
+    "listEmpty": "Aún no se han publicado artículos.",
+    "back": "Volver al Blog",
+    "ctaHeading": "Sube tu primer análisis de sangre gratis",
+    "ctaButton": "Comenzar gratis",
+    "ctaDesc": "Comienza a seguir tus análisis de sangre con ViziAI hoy.",
+    "by": "Por",
+    "articlesBy": "Artículos de {author}",
+    "tocLabel": "Contenido",
+    "allPosts": "Todos los artículos",
+    "filterByTag": "Filtrar por etiqueta",
+    "alsoIn": "También disponible en:",
+    "privacyLink": "Política de Privacidad"
+  },
+  "seo": {
+    "siteTitle": "ViziAI",
+    "titleTemplate": "{page} | ViziAI",
+    "defaultDescription": "Sube tus resultados de análisis de sangre y obtén análisis con inteligencia artificial e información visual de salud. Sigue las tendencias a lo largo del tiempo.",
+    "landingTitle": "Entiende tus Análisis de Sangre y Sigue los Resultados",
+    "landingDescription": "Sube tus resultados de análisis de sangre en PDF. ViziAI analiza tus valores con IA y muestra tendencias en gráficos claros. Empieza gratis.",
+    "ogImageAlt": "ViziAI — Seguimiento de análisis de sangre con IA"
+  },
+  "api": {
+    "profileNotFound": "Perfil no encontrado",
+    "profileDeleteFailed": "Error al eliminar perfil",
+    "profileCreateFailed": "Se ha producido un error al crear el perfil. Por favor, vuelva a intentarlo.",
+    "noProfileAccess": "No tiene acceso a este perfil",
+    "ownerCannotLeave": "El propietario del perfil no puede abandonarlo",
+    "leaveFailed": "Error al abandonar perfil",
+    "cannotChangeOwnAccess": "No puede cambiar su propio nivel de acceso",
+    "invalidAccessLevel": "El nivel de acceso debe ser 'viewer' o 'editor'",
+    "userAccessNotFound": "Acceso de usuario no encontrado",
+    "accessUpdateFailed": "Error al actualizar nivel de acceso",
+    "cannotRemoveOwnAccess": "No puede eliminar su propio acceso",
+    "accessRemoveFailed": "Error al eliminar acceso",
+    "invalidEmail": "Dirección de correo electrónico no válida",
+    "userAlreadyHasAccess": "Este usuario ya tiene acceso",
+    "inviteAlreadyPending": "Ya existe una invitación pendiente para este correo",
+    "inviteCreateFailed": "Error al crear invitación",
+    "onlyPdf": "Solo se aceptan archivos PDF",
+    "invalidPdf": "Archivo PDF no válido",
+    "fileAlreadyUploaded": "Este archivo ya ha sido subido",
+    "reportCapReached": "Este perfil ha alcanzado el límite del plan gratuito de {max} informes",
+    "inviteNotFound": "Invitación no encontrada",
+    "inviteInfoFailed": "Error al obtener detalles de la invitación",
+    "inviteCancelled": "Esta invitación ha sido cancelada",
+    "inviteAlreadyUsed": "Esta invitación ya ha sido utilizada",
+    "inviteExpired": "La invitación ha expirado",
+    "emailMismatch": "El correo electrónico no coincide",
+    "inviteNotFoundOrProcessed": "Invitación no encontrada o ya procesada"
+  }
+}

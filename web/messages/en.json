@@ -1,0 +1,757 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "change": "Change",
+    "ok": "OK",
+    "back": "Back",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Error",
+    "errorOccurred": "An error occurred",
+    "errorRetry": "An error occurred. Please try again.",
+    "somethingWentWrong": "Something went wrong",
+    "errorLogged": "Error logged. Please try again.",
+    "deleting": "Deleting...",
+    "deleteFailed": "Delete failed",
+    "saveFailed": "Save failed",
+    "updated": "Updated",
+    "recordDeleted": "Record deleted",
+    "confirmDelete": "Delete?",
+    "yesDelete": "Yes, Delete",
+    "copy": "Copy",
+    "copied": "Copied",
+    "redirecting": "Redirecting…",
+    "creating": "Creating…",
+    "profile": "Profile",
+    "selectProfile": "Select profile",
+    "low": "Low",
+    "high": "High",
+    "normal": "Normal",
+    "highNormal": "High Normal",
+    "ascending": "ascending",
+    "descending": "descending",
+    "justNow": "Just now",
+    "yesterday": "Yesterday",
+    "hoursAgo": "{count}h ago",
+    "copyright": "© 2026 ViziAI. All rights reserved.",
+    "privacyLink": "Privacy Policy",
+    "faqLink": "FAQ",
+    "enabizGuideLink": "e-Nabız Guide",
+    "blog": "Blog",
+    "toggleTheme": "Toggle theme",
+    "accessLevel": {
+      "owner": "Owner",
+      "editor": "Editor",
+      "viewer": "Viewer"
+    },
+    "footerProduct": "Product",
+    "footerSupport": "Support",
+    "footerPreferences": "Language & Theme"
+  },
+  "pages": {
+    "landing": {
+      "heroTitle": "Easily understand what's changing in your blood tests",
+      "heroDescription": "Upload your lab PDFs. See your values over time. Share with family.",
+      "getStartedFree": "Get Started Free",
+      "benefits": {
+        "uploadPdf": "Upload any lab PDF",
+        "uploadPdfDesc": "Reads and interprets lab results in any language. Including scanned documents.",
+        "seeTrends": "See trends over time",
+        "seeTrendsDesc": "Easily observe how the metrics that matter to you change over time.",
+        "familyProfiles": "Family profiles",
+        "familyProfilesDesc": "Share your profile with spouse. Create a profile for dad, share with your siblings."
+      },
+      "enabiz": {
+        "badge": "For Users in Turkey",
+        "title": "e-Nabız Integration",
+        "description": "Import all your e-Nabız lab results directly with our Chrome extension — no AI processing, no PDF downloads. One click.",
+        "cta": "Install Chrome Extension",
+        "howItWorks": "How does it work?"
+      },
+      "track": {
+        "badge": "Trend Tracking",
+        "title": "Track how your values change over time",
+        "description": "Every report you upload is added to your charts. See changes at a glance.",
+        "imageAlt": "ViziAI dashboard showing blood test trend charts",
+        "features": {
+          "autoUpdate": "Charts update automatically with every report you upload",
+          "atAGlance": "Normal, high, or low — understand at a glance with color coding",
+          "familyTrends": "Track each family member's trends separately"
+        }
+      },
+      "security": {
+        "title": "Your data is safe",
+        "euServers": {
+          "title": "EU Servers",
+          "description": "Your data is stored in Frankfurt, Germany. GDPR compliant."
+        },
+        "noPasswords": {
+          "title": "No Passwords Stored",
+          "description": "Sign in with Google only. No passwords in our system."
+        },
+        "encrypted": {
+          "title": "Encrypted Communication",
+          "description": "All data is encrypted in transit (HTTPS)."
+        },
+        "rightToDelete": {
+          "title": "Right to Delete",
+          "description": "Delete all your data anytime you want."
+        }
+      },
+      "trust": {
+        "encrypted": "Encrypted",
+        "private": "Private",
+        "free": "Free"
+      },
+      "faq": {
+        "title": "Frequently Asked Questions"
+      },
+      "finalCta": {
+        "title": "Start tracking your health today",
+        "subtitle": "Free forever. No credit card required."
+      }
+    },
+    "login": {
+      "testResults": "Test Results",
+      "signInWithGoogle": "Sign in with Google",
+      "signingIn": "Signing in…",
+      "accessDenied": "You do not have permission to sign in with this email address.",
+      "loginError": "An error occurred while signing in",
+      "termsAgreement": "By signing in, you agree to our Terms of Service and Privacy Policy."
+    },
+    "upload": {
+      "title": "Upload Test Report",
+      "selectPdf": "Select PDF file",
+      "testDate": "Test Date",
+      "metricName": "Metric name",
+      "value": "Value",
+      "deleteMetric": "Delete metric",
+      "reviewTitle": "Review Results",
+      "confirmSave": "Confirm & Save",
+      "resultsAdded": "Test results added to your profile",
+      "selectProfile": "Please select a profile",
+      "onlyPdf": "Only PDF files are accepted",
+      "uploadFailed": "Upload failed",
+      "extractionFailed": "Data extraction failed",
+      "dataLoadFailed": "Failed to load data",
+      "confirmFailed": "Confirmation failed",
+      "timeout": "Could not complete within 5 minutes. Please try again.",
+      "dropHere": "Drop PDF file here",
+      "dragOrClick": "Drag PDF file or click to select",
+      "uploading": "Uploading file…",
+      "metrics": "Metrics ({count})",
+      "metric": "Metric",
+      "unit": "Unit",
+      "refMin": "Ref Min",
+      "refMax": "Ref Max",
+      "refMinAria": "Reference minimum",
+      "refMaxAria": "Reference maximum",
+      "refPrefix": "Ref:",
+      "willBeAddedAs": "will be added as",
+      "willStayAs": "will stay as",
+      "convertUnit": "Convert unit",
+      "willConvertTo": "will be saved as",
+      "willKeepOriginal": "will keep original",
+      "saving": "Saving…",
+      "savedSuccessfully": "Saved Successfully",
+      "uploadAnother": "Upload Another File",
+      "goToDashboard": "Go to Dashboard",
+      "uploadNewFile": "Upload New File",
+      "alreadyUploaded": "This file has already been uploaded: {date}",
+      "reportCapReached": "Report limit reached",
+      "reportCapDescription": "This profile has reached the free plan limit of {max} reports. Pro plan coming soon.",
+      "orImportFromEnabiz": "or import from e-Nabız",
+      "enabizImportTitle": "Import from e-Nabız",
+      "enabizImportDescription": "Import your lab results from e-Nabız to ViziAI with one click using the Chrome extension.",
+      "enabizStep1": "Install the extension from the Chrome Web Store",
+      "enabizStep2": "Create a key from Settings → API Keys",
+      "enabizStep3": "Go to enabiz.gov.tr → Tahlillerim and click \"Send to ViziAI\"",
+      "installExtension": "Install Chrome Extension",
+      "createApiKey": "Create API Key",
+      "setupGuideLink": "How to set up?"
+    },
+    "enabizImport": {
+      "reviewTitle": "Review e-Nabız Import",
+      "testDate": "Test Date",
+      "metricName": "Metric name",
+      "value": "Value",
+      "unit": "Unit",
+      "refMin": "Ref Min",
+      "refMax": "Ref Max",
+      "refMinAria": "Reference minimum",
+      "refMaxAria": "Reference maximum",
+      "refPrefix": "Ref:",
+      "metric": "Metric",
+      "metrics": "Metrics ({count})",
+      "deleteMetric": "Delete metric",
+      "willBeAddedAs": "will be added as",
+      "willStayAs": "will stay as",
+      "convertUnit": "Convert unit",
+      "willConvertTo": "will be saved as",
+      "willKeepOriginal": "will keep original",
+      "confirmSave": "Confirm & Save",
+      "confirmFailed": "Confirmation failed",
+      "skipImport": "Skip",
+      "savedSuccessfully": "Saved Successfully",
+      "resultsAdded": "Test results imported from e-Nabız",
+      "goToDashboard": "Go to Dashboard",
+      "loadFailed": "Failed to load import data",
+      "alreadyProcessed": "Import Already Processed",
+      "alreadyProcessedDescription": "This import has already been confirmed or has expired.",
+      "collision": {
+        "title": "Existing report found for this date",
+        "highSimilarity": "This report appears to already exist in your profile.",
+        "lowSimilarity": "A report with similar metrics exists for this date.",
+        "overlapInfo": "{similarity}% similar — {overlapping} matching metrics out of {existingCount} existing / {newCount} new (source: {source})",
+        "skip": "Skip import",
+        "skipDescription": "Don't import this report — it's a duplicate.",
+        "overwrite": "Overwrite existing",
+        "overwriteDescription": "Replace the existing report's metrics with these new values.",
+        "createSeparate": "Create separate report",
+        "createSeparateDescription": "Keep both reports. This is a different test type for the same date.",
+        "selectAction": "How should we handle this?",
+        "recommendSkip": "These values are nearly identical to the existing report. We recommend skipping.",
+        "recommendSeparate": "There are differences from the existing report. Review the comparison and choose an option.",
+        "existing": "Existing",
+        "new": "New"
+      },
+      "importingToProfile": "These results will be added to {profileName}'s profile"
+    },
+    "dashboard": {
+      "loadingData": "Loading data…",
+      "metricOrderFailed": "Failed to load metric order.",
+      "sortSaveFailed": "Failed to save order. Please try again.",
+      "sortReset": "Order reset to default.",
+      "sortResetFailed": "Failed to reset order. Please try again.",
+      "moveTopFailed": "Failed to move metric to top. Please try again.",
+      "clearSearch": "Clear search",
+      "closeSearch": "Close search",
+      "resizeMetricGrid": "Resize metric grid",
+      "values": "Values",
+      "lastValue": "Latest",
+      "lastValueShort": "Latest",
+      "average": "Average",
+      "averageShort": "Avg.",
+      "all": "All",
+      "last90": "Last 90 days",
+      "last30": "Last 30 days",
+      "last15": "Last 15 days",
+      "search": "Search",
+      "searchPlaceholder": "Search…",
+      "searchMetric": "Search metrics",
+      "sort": "Sort",
+      "sortTitle": "Sort Metrics",
+      "sortDescription": "Drag metrics to change order",
+      "resetDefault": "Reset to Default",
+      "sendToTop": "Send to top",
+      "details": "Details",
+      "refRange": "Reference range",
+      "minimum": "Minimum",
+      "maximum": "Maximum",
+      "status": "Status",
+      "noData": "No data",
+      "nValues": "{count} values",
+      "weight": "Weight",
+      "bpSystolic": "Blood Pressure (Systolic)",
+      "bpDiastolic": "Blood Pressure (Diastolic)",
+      "dataLoadFailed": "Failed to load data"
+    },
+    "settings": {
+      "testReports": "Test Reports",
+      "weight": "Weight",
+      "bloodPressure": "Blood Pressure",
+      "uploadDate": "Upload Date",
+      "testDate": "Test Date",
+      "noTestDate": "No test date",
+      "filesLoadFailed": "Failed to load files",
+      "filesLoadError": "An error occurred while loading files",
+      "deletionFailed": "Deletion failed",
+      "fileNotFound": "File not found",
+      "fileDetailsFailed": "Failed to load file details",
+      "valueRequired": "Value cannot be empty",
+      "metricUpdated": "Metric updated",
+      "uploadedFiles": "Uploaded Files",
+      "fileName": "File Name",
+      "metricCount": "Metric",
+      "viewValues": "View Values",
+      "metricsWillBeDeleted": "{count} metrics will be deleted.",
+      "fileDeleted": "File deleted",
+      "fileDeleteError": "Error deleting file",
+      "noFilesYet": "No files uploaded yet.",
+      "testPrefix": "Test:",
+      "testName": "Test Name",
+      "reference": "Reference",
+      "noMetricsFound": "No metrics found in this file.",
+      "testDateLabel": "Test date: {date}",
+      "refMinLabel": "Ref. Min",
+      "refMaxLabel": "Ref. Max",
+      "refPrefix": "Ref:",
+      "unsorted": "unsorted",
+      "actions": "Actions"
+    },
+    "preferences": {
+      "title": "Settings",
+      "account": "Account",
+      "displayName": "Display Name",
+      "displayNamePlaceholder": "Your name",
+      "displayNameHint": "This is how your name appears in shared profiles.",
+      "email": "Email",
+      "emailHint": "Managed by your Google account. Cannot be changed here.",
+      "language": "Language",
+      "languageLabel": "Interface Language",
+      "languageHint": "Changes the language across all devices when you sign in.",
+      "timezone": "Timezone",
+      "timezoneLabel": "Your Timezone",
+      "timezoneHint": "Used for displaying dates and times.",
+      "theme": "Appearance",
+      "themeLabel": "Theme",
+      "themeSystem": "System Default",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeHint": "Synced across devices when you sign in."
+    },
+    "access": {
+      "profileDescription": "Upload test results and track changes over time.",
+      "createProfile": "Create New Profile",
+      "leaveProfile": "Leave Profile",
+      "deleteProfile": "Delete Profile",
+      "accessManagement": "Access Management",
+      "noProfilesYet": "No profiles yet",
+      "createProfileDescription": "Create a new profile for the person you want to track. Upload test results and track changes over time.",
+      "membersWithAccess": "Members With Access",
+      "leaveConfirm": "Are you sure you want to leave this profile? A new invite will be required to regain access.",
+      "yesLeave": "Yes, Leave",
+      "invite": "Invite",
+      "pendingInvites": "Pending Invites",
+      "notYetJoined": "Not Yet Joined",
+      "deleteConfirm": "Are you sure you want to delete this profile? This action cannot be undone.",
+      "deleteDataTitle": "Data that will be deleted:",
+      "deleteReportCount": "{count} test reports",
+      "deleteBpCount": "{count} blood pressure records",
+      "deleteWeightCount": "{count} weight records",
+      "deleteSharedWarning": "This profile is shared with {count} people. They will lose access:",
+      "removeMember": "Remove member",
+      "removeConfirmText": "{name} will no longer have access to this profile.",
+      "removeConfirm": "Remove",
+      "copyLink": "Copy link",
+      "revokeInvite": "Revoke invite",
+      "revokeInviteConfirm": "The invite for {email} will be revoked. They won't be able to use the invite link.",
+      "removeAllowedEmail": "Remove",
+      "removeAllowedEmailConfirm": "{email} will no longer be able to access this profile, even if they sign up.",
+      "pending": "Pending",
+      "accountNotCreated": "Account not created",
+      "awaitingRegistration": "Awaiting Registration"
+    },
+    "onboarding": {
+      "visualize": "Visualize your test results and track your health trends.",
+      "createProfileTitle": "Create a Profile",
+      "addProfile": "Add New Profile",
+      "profileNameLabel": "Profile Name",
+      "profileNamePlaceholder": "e.g. John D.",
+      "profileNameRequired": "Profile name is required",
+      "profileCreated": "Profile Created",
+      "profileCreateFailed": "Failed to create profile",
+      "enterPersonName": "Enter the name of the person whose test results you want to track",
+      "welcomeTitle": "Welcome to ViziAI",
+      "step1Title": "Create a profile",
+      "step1Description": "For yourself or family members",
+      "step2Title": "Upload PDF",
+      "step2Description": "AI automatically analyzes your test reports",
+      "step3Title": "Track trends",
+      "step3Description": "Visualize changes over time",
+      "getStarted": "Get Started",
+      "nameHint": "This name is only visible to you and you can change it anytime",
+      "uploadPromptDescription": "You can now upload your first test report",
+      "uploadPdf": "Upload PDF",
+      "dropHere": "Drop PDF file here",
+      "dragOrClick": "Drag and drop or click to select",
+      "skipForNow": "Skip for Now"
+    },
+    "apiKeys": {
+      "title": "API Keys",
+      "createKey": "Create Key",
+      "createKeyTitle": "Create API Key",
+      "keyNameLabel": "Key Name",
+      "noKeys": "No API keys yet",
+      "noKeysDescription": "Create an API key to connect the e-Nabız Chrome extension to your profile.",
+      "extensionTitle": "e-Nabız Chrome Extension",
+      "extensionDescription": "Import lab results directly from e-Nabız into ViziAI — no PDF upload needed. Desktop Chrome only.",
+      "guideLink": "Setup Guide",
+      "lastUsed": "Last used",
+      "revokeKey": "Revoke key",
+      "confirmRevoke": "Revoke",
+      "revoked": "Revoked",
+      "revokedKeys": "Revoked Keys",
+      "keyWarning": "Copy this key now. You won't be able to see it again.",
+      "done": "Done"
+    },
+    "invite": {
+      "profileInvite": "Profile Invite",
+      "inviteNotFound": "Invite Not Found",
+      "linkInvalid": "This link is invalid.",
+      "inviteCancelled": "Invite Cancelled",
+      "inviteAlreadyUsed": "Invite Already Used",
+      "inviteAlreadyAccepted": "This invite has already been accepted.",
+      "inviteExpired": "Invite Expired",
+      "inviteLoadError": "An error occurred while loading invite details.",
+      "accessGranted": "Access Granted",
+      "inviteLink": "Invite Link",
+      "now": "now",
+      "revokedDescription": "The access invite to {profileName} profile has been revoked.",
+      "expiredDescription": "The access invite to {profileName} profile has expired.",
+      "invitedToProfile": "You have been invited to the following profile:",
+      "accessLevelLabel": "Access level:",
+      "emailMismatchTitle": "Email address does not match",
+      "emailMismatchDescription": "This invite was sent to {email}.",
+      "loggedInAs": "You are currently logged in as {email}.",
+      "acceptInvite": "Accept Invite",
+      "claimFailed": "Could not accept invite"
+    }
+  },
+  "components": {
+    "header": {
+      "mainNav": "Main navigation",
+      "home": "ViziAI - Home",
+      "testReports": "Test Reports",
+      "add": "Add",
+      "addBP": "Add Blood Pressure",
+      "addWeight": "Add Weight",
+      "uploadReport": "Upload Report",
+      "userMenu": "User menu",
+      "profiles": "Profiles",
+      "lightTheme": "Light Theme",
+      "darkTheme": "Dark Theme",
+      "logout": "Sign Out",
+      "login": "Sign In",
+      "settings": "Settings",
+      "changeLanguage": "Change language",
+      "apiKeys": "API Keys"
+    },
+    "extraction": {
+      "readingPdf": "Reading PDF…",
+      "scanningPages": "Scanning pages…",
+      "findingValues": "Finding test values…",
+      "checkingRanges": "Checking reference ranges…",
+      "normalizingNames": "Normalizing metric names…",
+      "structuringData": "Structuring data…",
+      "aiAnalyzing": "AI Analyzing"
+    },
+    "emptyState": {
+      "noReports": "No test reports yet",
+      "startByUploading": "Start by uploading your first report.",
+      "startByUploadingFor": "— start by uploading their first test report.",
+      "aiExtracts": "Our AI-powered system automatically extracts data from PDFs.",
+      "uploadFirst": "Upload First Test"
+    },
+    "onboardingChecklist": {
+      "title": "Getting Started",
+      "subtitle": "Complete these steps to get the most out of ViziAI.",
+      "uploadReports": "Upload reports ({count}/3)",
+      "logWeight": "Log weight",
+      "logBloodPressure": "Log blood pressure",
+      "uploadNext": "Upload Next Report"
+    },
+    "ghostedChart": {
+      "needMoreData": "Upload another report to see trends over time.",
+      "uploadAnother": "Upload Report"
+    },
+    "profileSwitcher": {
+      "selectProfile": "Select Profile",
+      "addProfile": "Add New Profile",
+      "reportCount": "{count}/{max} reports"
+    },
+    "inviteModal": {
+      "sendFailed": "Failed to send invite",
+      "inviteTitle": "{profileName} — Invite",
+      "knownUsers": "Known Users",
+      "orEnterEmail": "Or enter email",
+      "emailLabel": "Email",
+      "accessLevelLabel": "Access Level",
+      "invite": "Invite",
+      "shareLink": "Share this link with the invited person:",
+      "shareOnWhatsApp": "Share on WhatsApp",
+      "whatsAppMessage": "I want to share the {profileName} profile with you. You can access it with this link: {url}",
+      "directAccessGranted": "{name} can now access the {profileName} profile. We sent them an email to let them know.",
+      "directWhatsAppHint": "You can also let them know via WhatsApp:",
+      "directWhatsApp": "Notify on WhatsApp",
+      "whatsAppMessageDirect": "I shared the {profileName} profile with you on ViziAI. Sign in at {url} to see the values.",
+      "pickContact": "Pick from Contacts",
+      "emailSent": "Invite email sent to {email}",
+      "inviteSentTitle": "Invite Sent",
+      "inviteSentBody": "We sent an invite email to {email}. They'll get access once they sign up. The invite expires in 30 days.",
+      "shareAlternative": "You can also share via WhatsApp:",
+      "linkDisclaimer": "This link is not public. Only users who sign in with {email} can access this profile."
+    },
+    "metricChart": {
+      "removeChart": "Remove chart",
+      "noData": "No data found",
+      "noValue": "No data",
+      "range": "Range",
+      "refMin": "Min",
+      "refMax": "Max"
+    },
+    "notification": {
+      "viewProfiles": "View Profiles",
+      "someone": "Someone",
+      "addedToProfile": "{grantor} added you to {profileName} as {level}."
+    }
+  },
+  "tracking": {
+    "systolicFriendly": "Systolic Blood Pressure",
+    "diastolicFriendly": "Diastolic Blood Pressure",
+    "pulse": "Pulse",
+    "weightPlaceholder": "Morning, empty stomach…",
+    "dataLoadFailed": "Failed to load data",
+    "dataLoadError": "An error occurred while loading data",
+    "validWeight": "Enter a valid weight (1-500)",
+    "validBP": "Enter valid blood pressure values",
+    "validPulse": "Enter a valid pulse (20-250)",
+    "registrationFailed": "Registration failed",
+    "profilesLoadFailed": "Failed to load profiles",
+    "addBPTitle": "Add Blood Pressure",
+    "addWeightTitle": "Add Weight",
+    "bpSaved": "Blood pressure saved",
+    "addingMeasurementFor": "Adding measurement for {profileName}",
+    "systolicUpper": "Systolic (upper)",
+    "diastolicLower": "Diastolic (lower)",
+    "pulseOptional": "Pulse (optional)",
+    "existingEntryWarning": "An entry already exists today ({values} at {time}). Would you like to replace it?",
+    "recentMeasurements": "Recent measurements",
+    "date": "Date",
+    "weightKgLabel": "Weight (kg)",
+    "note": "Note",
+    "actions": "Actions",
+    "noRecords": "No records yet.",
+    "systolicDiastolic": "Systolic/Diastolic",
+    "systolic": "Systolic",
+    "diastolic": "Diastolic",
+    "replace": "Replace",
+    "weightLabel": "Weight",
+    "weightSaved": "Weight saved",
+    "kgFromLast": "{diff} kg from last measurement",
+    "noteOptional": "Note (optional)",
+    "existingWeightWarning": "An entry already exists today ({weight} kg at {time}). Would you like to replace it?"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: February 28, 2026",
+    "intro": "ViziAI takes your privacy seriously. This policy explains what data we collect, how we use it, and your rights. We keep it simple and transparent — no legalese.",
+    "dataCollection": {
+      "title": "What We Collect",
+      "description": "When you use ViziAI, we collect:",
+      "items": {
+        "account": "Your Google account email and name (for authentication)",
+        "bloodTests": "Blood test PDF files you upload (temporarily stored during processing)",
+        "labValues": "Extracted lab values, metric names, and reference ranges",
+        "tracking": "Health tracking data you manually enter (weight, blood pressure)",
+        "usage": "Basic usage analytics (page visits, feature usage) via Google Analytics"
+      }
+    },
+    "dataStorage": {
+      "title": "How We Store Your Data",
+      "description": "Your data is stored securely in a Neon Postgres database. PDF files are temporarily stored in Vercel Blob during processing and deleted after extraction is complete. All connections use HTTPS encryption."
+    },
+    "aiProcessing": {
+      "title": "AI Processing",
+      "description": "When you upload a blood test PDF, we use OpenAI's API to extract lab values from the document. The PDF content is sent to OpenAI for processing and is subject to OpenAI's data usage policies. We do not use your health data to train AI models."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "description": "We use essential cookies for authentication (keeping you logged in) and a locale preference cookie (remembering your language choice). Google Analytics uses cookies for anonymous usage statistics. We do not use advertising or tracking cookies."
+    },
+    "gdpr": {
+      "title": "Your Rights",
+      "description": "You have the right to:",
+      "items": {
+        "access": "Access all data we store about you",
+        "export": "Export your data in a standard format",
+        "delete": "Request deletion of your account and all associated data",
+        "correct": "Correct any inaccurate data",
+        "withdraw": "Withdraw consent and stop using the service at any time"
+      }
+    },
+    "dataDeletion": {
+      "title": "Data Deletion",
+      "description": "You can delete individual reports, profiles, or your entire account from the Settings page. When you delete data, it is permanently removed from our database. There is no recovery."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "For privacy-related questions or data requests, contact us at:",
+      "email": "privacy@viziai.app"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about ViziAI",
+    "metaDescription": "How ViziAI works, how to upload lab results, import from e-Nabız, track trends, and manage family profiles. Common questions answered.",
+    "questions": {
+      "whatIsViziAI": {
+        "q": "What is ViziAI?",
+        "a": "ViziAI is a health tracking platform that lets you upload blood test results as PDFs and analyze them with AI. Track your values over time with visual charts and manage family members' results in separate profiles."
+      },
+      "noMedicalAdvice": {
+        "q": "Does ViziAI interpret my results or diagnose conditions?",
+        "a": "No. ViziAI only organizes your lab results — it collects reports from different languages and laboratories in one place, matches metric names, and shows your trends over time. It does not provide any medical interpretation, diagnosis, or treatment advice. Always discuss your results with your doctor."
+      },
+      "howToUpload": {
+        "q": "How do I upload my test results?",
+        "a": "Click \"Upload Report\" from the dashboard and drag and drop your PDF file. Our AI reads the PDF and automatically extracts metric names, values, and reference ranges. Review and confirm the results, and they'll be saved to your profile."
+      },
+      "enabizImport": {
+        "q": "Can I import from e-Nabız?",
+        "a": "Yes! Install our <cws>Chrome extension</cws>, create an API key and paste it into the extension. Then go to enabiz.gov.tr's Tahlillerim page and click \"Send to ViziAI\" to transfer your results with one click. See our <guide>setup guide</guide> for step-by-step instructions."
+      },
+      "dataSecure": {
+        "q": "Is my data secure?",
+        "a": "Yes. Your data is stored in a secure Neon Postgres database and all connections use HTTPS encryption. Uploaded PDFs are deleted after processing. Only you and people you explicitly grant access to can view your data."
+      },
+      "familyTracking": {
+        "q": "How do I track family members' data?",
+        "a": "You can create a separate profile for each family member. Share profiles with others and set access levels as owner, editor, or viewer."
+      },
+      "isFree": {
+        "q": "Is ViziAI free?",
+        "a": "ViziAI is currently completely free. We'll add a paid plan with advanced features in the future, but there will always be a free tier."
+      },
+      "languages": {
+        "q": "What languages do you support?",
+        "a": "ViziAI's interface supports Turkish, English, Spanish, German, French, and Dutch. Our AI can also process lab PDFs in all six languages."
+      },
+      "testsAbroad": {
+        "q": "Can I upload tests done abroad?",
+        "a": "Yes! You can upload lab reports from any country in supported languages (Turkish, English, Spanish, German, French, Dutch). All results are unified in a single dashboard."
+      },
+      "afterUpload": {
+        "q": "What happens after I upload a PDF?",
+        "a": "Our AI reads your PDF and extracts every metric name, value, and reference range. You can review, edit, and confirm the results in a review step. Once confirmed, the data is saved to your profile and appears on your dashboard."
+      },
+      "whoCanSee": {
+        "q": "Who can see my data?",
+        "a": "Only you and people you explicitly grant access to through profile sharing settings. You can set access levels for each person as owner, editor, or viewer."
+      },
+      "deleteData": {
+        "q": "Can I delete my data?",
+        "a": "Yes. You can delete individual reports, profiles, or your entire account from the Settings page. Deleted data is permanently removed from the database and cannot be recovered."
+      },
+      "colorMeaning": {
+        "q": "What do the colors mean?",
+        "a": "Green indicates the value is within the reference range. Amber signals borderline values. Terracotta (orange-brown) means the value is outside the reference range. We use terracotta instead of bright red to avoid unnecessary alarm."
+      },
+      "referenceRanges": {
+        "q": "Where do reference ranges come from?",
+        "a": "Reference ranges are extracted directly from the PDF you upload — we use your lab's actual ranges. Different labs may use different ranges, and that's normal."
+      },
+      "mobileApp": {
+        "q": "Is there a mobile app?",
+        "a": "ViziAI is currently a web application, but it's designed to work great on mobile devices. Visit viziai.app from your phone's browser for the full experience."
+      },
+      "chromeExtension": {
+        "q": "How does the Chrome extension work?",
+        "a": "Install our extension from the <cws>Chrome Web Store</cws>. Create an API key at viziai.app and paste it into the extension window. Then on enabiz.gov.tr → Tahlillerim, a \"Send to ViziAI\" button appears next to each report. One click transfers your results. For detailed instructions, check our <guide>setup guide</guide>."
+      }
+    },
+    "contact": {
+      "title": "Still have questions?",
+      "subtitle": "Send us a message and we'll get back to you.",
+      "name": "Your name",
+      "email": "Email",
+      "message": "Your message",
+      "send": "Send",
+      "sending": "Sending…",
+      "success": "Message sent! We'll get back to you soon.",
+      "error": "Failed to send. Please try again."
+    }
+  },
+  "enabizGuide": {
+    "title": "e-Nabız Chrome Extension Guide",
+    "subtitle": "Step-by-step setup to import your e-Nabız lab results into ViziAI.",
+    "metaDescription": "Import your full e-Nabız lab history into ViziAI with one click. See years of blood test data as visual charts, track trends, and manage family profiles.",
+    "desktopOnly": "Chrome extensions only work on desktop Chrome, not on mobile devices. After importing from a computer, you can view your results on any device.",
+    "steps": {
+      "step1": {
+        "title": "Install the extension",
+        "desc": "Install the ViziAI e-Nabız extension from the <cws>Chrome Web Store</cws>."
+      },
+      "step2": {
+        "title": "Create an API key",
+        "desc": "Go to <apikeys>viziai.app → Settings → API Keys</apikeys> and create a key. If you have multiple profiles, make sure to select the right one — all reports imported with this key will be saved to that profile. You can create separate API keys for different profiles."
+      },
+      "step3": {
+        "title": "Copy the key",
+        "desc": "Copy the generated key using the copy button."
+      },
+      "step4": {
+        "title": "Paste it into the extension",
+        "desc": "Open the ViziAI extension from Chrome's extensions area. Paste your API key and click Test Connection."
+      },
+      "step5": {
+        "title": "Click \"Send to ViziAI\" on e-Nabız",
+        "desc": "Log into <enabiz>enabiz.gov.tr</enabiz> and open the Tahlillerim (My Lab Results) page. Click the green \"Send to ViziAI\" button next to any report.",
+        "hint": "If you don't see the button, make sure you've added the API key to the extension and refresh the page once."
+      },
+      "step6": {
+        "title": "Review and confirm",
+        "desc": "A popup shows your lab values. Confirm to import them into your profile."
+      }
+    },
+    "installCta": "Install Chrome Extension",
+    "createKeyCta": "Create API Key"
+  },
+  "blog": {
+    "listTitle": "Blood Test Guides and Health Insights | ViziAI",
+    "listDescription": "Guides on understanding blood test results, importing from e-Nabız, tracking health trends over time, and comparing lab reports across countries with AI.",
+    "listHeading": "Blog",
+    "listEmpty": "No articles published yet.",
+    "back": "Back to Blog",
+    "ctaHeading": "Upload your first blood test for free",
+    "ctaButton": "Get started free",
+    "ctaDesc": "Start tracking your blood test results with ViziAI today.",
+    "by": "By",
+    "articlesBy": "Articles by {author}",
+    "tocLabel": "Contents",
+    "allPosts": "All posts",
+    "filterByTag": "Filter by tag",
+    "alsoIn": "Also available in:",
+    "privacyLink": "Privacy Policy"
+  },
+  "seo": {
+    "siteTitle": "ViziAI",
+    "titleTemplate": "{page} | ViziAI",
+    "defaultDescription": "Upload your blood test results and get AI-powered analysis with visual health insights. Track trends across time and languages.",
+    "landingTitle": "Track Your Blood Test Results and Understand Health Trends",
+    "landingDescription": "Upload blood test PDFs and let ViziAI analyze your results with AI. Track health trends over time with clear visual charts and dashboards.",
+    "ogImageAlt": "ViziAI — AI-Powered Blood Test Tracking"
+  },
+  "api": {
+    "profileNotFound": "Profile not found",
+    "profileDeleteFailed": "Failed to delete profile",
+    "profileCreateFailed": "An error occurred while creating profile. Please try again.",
+    "noProfileAccess": "You do not have access to this profile",
+    "ownerCannotLeave": "Profile owner cannot leave the profile",
+    "leaveFailed": "Failed to leave profile",
+    "cannotChangeOwnAccess": "You cannot change your own access level",
+    "invalidAccessLevel": "Access level must be 'viewer' or 'editor'",
+    "userAccessNotFound": "User access not found",
+    "accessUpdateFailed": "Failed to update access level",
+    "cannotRemoveOwnAccess": "You cannot remove your own access",
+    "accessRemoveFailed": "Failed to remove access",
+    "invalidEmail": "Invalid email address",
+    "userAlreadyHasAccess": "This user already has access",
+    "inviteAlreadyPending": "A pending invite already exists for this email",
+    "inviteCreateFailed": "Failed to create invite",
+    "onlyPdf": "Only PDF files are accepted",
+    "invalidPdf": "Invalid PDF file",
+    "fileAlreadyUploaded": "This file has already been uploaded",
+    "reportCapReached": "This profile has reached the free plan limit of {max} reports",
+    "inviteNotFound": "Invite not found",
+    "inviteInfoFailed": "Failed to retrieve invite details",
+    "inviteCancelled": "This invite has been cancelled",
+    "inviteAlreadyUsed": "This invite has already been used",
+    "inviteExpired": "Invite has expired",
+    "emailMismatch": "Email does not match",
+    "inviteNotFoundOrProcessed": "Invite not found or already processed"
+  }
+}
