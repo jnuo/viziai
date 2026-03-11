@@ -159,9 +159,8 @@ export default function ReviewWorkbenchPage() {
       if (newRefLow !== m.refLow) c.refLow = newRefLow;
       if (newRefHigh !== m.refHigh) c.refHigh = newRefHigh;
 
-      // Only include if there are actual changes
-      const { metricId: _, ...fields } = c;
-      if (Object.keys(fields).length > 0) corrections.push(c);
+      // Only include if there are actual changes beyond metricId
+      if (Object.keys(c).length > 1) corrections.push(c);
     }
 
     return corrections;
