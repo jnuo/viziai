@@ -537,7 +537,7 @@ function UploadPageContent(): React.ReactElement {
       <main
         className={cn(
           "container mx-auto p-4 space-y-6",
-          status === "review" && fileUrl ? "max-w-7xl" : "max-w-3xl",
+          status === "review" && fileUrl ? "px-6" : "max-w-3xl",
         )}
       >
         <div className="flex items-center gap-2">
@@ -717,8 +717,13 @@ function UploadPageContent(): React.ReactElement {
                       {t("metrics", { count: editedMetrics.length })}
                     </Label>
 
-                    {/* Desktop table view */}
-                    <div className="hidden md:block border rounded-lg overflow-hidden">
+                    {/* Desktop table view — hidden when PDF sidebar narrows the column */}
+                    <div
+                      className={cn(
+                        "border rounded-lg overflow-hidden",
+                        fileUrl ? "hidden" : "hidden md:block",
+                      )}
+                    >
                       <div className="max-h-96 overflow-y-auto">
                         <table className="w-full text-sm">
                           <thead className="bg-muted sticky top-0">
@@ -913,8 +918,10 @@ function UploadPageContent(): React.ReactElement {
                       </div>
                     </div>
 
-                    {/* Mobile card view */}
-                    <div className="md:hidden space-y-2 pb-20">
+                    {/* Card view — always visible when PDF sidebar is present, otherwise mobile only */}
+                    <div
+                      className={cn("space-y-2 pb-20", !fileUrl && "md:hidden")}
+                    >
                       {editedMetrics.map((metric, index) => (
                         <MetricReviewCard
                           key={metric._key}
@@ -930,8 +937,13 @@ function UploadPageContent(): React.ReactElement {
                     </div>
                   </div>
 
-                  {/* Mobile: sticky actions */}
-                  <div className="md:hidden sticky bottom-0 bg-background border-t p-3 pb-safe">
+                  {/* Sticky actions — visible when using card view (mobile or PDF sidebar) */}
+                  <div
+                    className={cn(
+                      "sticky bottom-0 bg-background border-t p-3 pb-safe",
+                      !fileUrl && "md:hidden",
+                    )}
+                  >
                     <div className="flex flex-col-reverse gap-2">
                       <Button
                         variant="outline"
@@ -950,8 +962,13 @@ function UploadPageContent(): React.ReactElement {
                     </div>
                   </div>
 
-                  {/* Desktop: inline actions */}
-                  <div className="hidden md:flex gap-3 justify-end">
+                  {/* Desktop inline actions — hidden when PDF sidebar forces card view */}
+                  <div
+                    className={cn(
+                      "gap-3 justify-end",
+                      fileUrl ? "hidden" : "hidden md:flex",
+                    )}
+                  >
                     <Button variant="outline" onClick={handleCancel}>
                       {tc("cancel")}
                     </Button>

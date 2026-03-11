@@ -196,8 +196,10 @@ export default function FileDetailPage(): React.ReactElement {
     );
   }
 
+  const hasPdf = !!file.blob_url;
+
   return (
-    <div className="space-y-6">
+    <div className={cn("space-y-6", !hasPdf && "max-w-4xl mx-auto")}>
       <div className="flex items-center gap-2">
         <Button variant="ghost" size="sm" onClick={() => router.back()}>
           <ChevronLeft aria-hidden="true" className="h-4 w-4 mr-1" />
@@ -227,8 +229,13 @@ export default function FileDetailPage(): React.ReactElement {
               </p>
             ) : (
               <>
-                {/* Desktop table view */}
-                <div className="hidden md:block border rounded-lg overflow-hidden">
+                {/* Desktop table view — hidden when PDF sidebar narrows the column */}
+                <div
+                  className={cn(
+                    "border rounded-lg overflow-hidden",
+                    hasPdf ? "hidden" : "hidden md:block",
+                  )}
+                >
                   <div className="max-h-[600px] overflow-y-auto">
                     <table className="w-full text-sm">
                       <thead className="bg-muted sticky top-0">
@@ -407,8 +414,8 @@ export default function FileDetailPage(): React.ReactElement {
                   </div>
                 </div>
 
-                {/* Mobile card view */}
-                <div className="md:hidden space-y-2">
+                {/* Card view — always visible when PDF sidebar is present, otherwise mobile only */}
+                <div className={cn("space-y-2", !hasPdf && "md:hidden")}>
                   {metrics.map((metric) => {
                     const isOutOfRange = checkOutOfRange(
                       metric.value,

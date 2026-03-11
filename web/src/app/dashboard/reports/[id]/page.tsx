@@ -154,7 +154,7 @@ export default function ReportDetailPage() {
     <main
       className={cn(
         "mx-auto px-4 py-8 space-y-6",
-        report.blobUrl ? "max-w-7xl" : "max-w-4xl",
+        report.blobUrl ? "px-6" : "max-w-4xl",
       )}
     >
       {/* Header */}
@@ -236,8 +236,13 @@ export default function ReportDetailPage() {
               </div>
             ) : (
               <>
-                {/* Desktop table */}
-                <div className="hidden sm:block overflow-x-auto">
+                {/* Desktop table — hidden when PDF sidebar narrows the column */}
+                <div
+                  className={cn(
+                    "overflow-x-auto",
+                    report.blobUrl ? "hidden" : "hidden sm:block",
+                  )}
+                >
                   <table className="w-full text-sm" aria-label="Report metrics">
                     <thead>
                       <tr className="border-b text-left text-muted-foreground">
@@ -303,8 +308,11 @@ export default function ReportDetailPage() {
                   </table>
                 </div>
 
-                {/* Mobile cards */}
-                <ul className="sm:hidden space-y-3" aria-label="Report metrics">
+                {/* Card view — always visible when PDF sidebar is present, otherwise mobile only */}
+                <ul
+                  className={cn("space-y-3", !report.blobUrl && "sm:hidden")}
+                  aria-label="Report metrics"
+                >
                   {metrics.map((m) => (
                     <li
                       key={m.id}
