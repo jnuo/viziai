@@ -15,6 +15,7 @@ import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import { ArrowLeft, Check, FileText, Pencil, Save, X } from "lucide-react";
+import { ReportReviewLayout } from "@/components/report-review-layout";
 
 /* ---------- Types ---------- */
 
@@ -26,6 +27,7 @@ interface Metric {
   refLow: number | null;
   refHigh: number | null;
   flag: string | null;
+  metricDefinitionId: string | null;
 }
 
 interface ReportData {
@@ -273,35 +275,8 @@ export default function ReviewWorkbenchPage() {
         )}
       </div>
 
-      {/* Two-column layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        {/* Left: PDF viewer */}
-        <Card className="overflow-hidden">
-          <CardHeader>
-            <CardTitle className="text-lg">Original PDF</CardTitle>
-          </CardHeader>
-          <CardContent>
-            {report.blobUrl ? (
-              <iframe
-                src={report.blobUrl}
-                className="w-full h-[600px] rounded-lg border"
-                title="Original PDF document"
-              />
-            ) : (
-              <div className="flex flex-col items-center gap-3 py-16">
-                <FileText
-                  className="size-12 text-muted-foreground"
-                  aria-hidden="true"
-                />
-                <p className="text-sm text-muted-foreground">
-                  No PDF available for this report.
-                </p>
-              </div>
-            )}
-          </CardContent>
-        </Card>
-
-        {/* Right: Editable metrics table */}
+      {/* PDF + metrics layout */}
+      <ReportReviewLayout pdfUrl={report.blobUrl}>
         <Card>
           <CardHeader>
             <CardTitle className="text-lg">Extracted Metrics</CardTitle>
@@ -487,6 +462,18 @@ export default function ReviewWorkbenchPage() {
                                 Edited
                               </Badge>
                             )}
+                            {m.metricDefinitionId ? (
+                              <Badge
+                                variant="outline"
+                                className="ml-1.5 text-[10px] border-status-normal text-status-normal px-1 py-0"
+                              >
+                                Linked
+                              </Badge>
+                            ) : (
+                              <span className="ml-1.5 text-[10px] text-muted-foreground/50">
+                                unmapped
+                              </span>
+                            )}
                           </td>
                           <td className="py-3 text-right tabular-nums font-semibold">
                             {hasEdit ? edit!.value : m.value}
@@ -528,7 +515,7 @@ export default function ReviewWorkbenchPage() {
             )}
           </CardContent>
         </Card>
-      </div>
+      </ReportReviewLayout>
 
       {/* Review actions */}
       <Card>
