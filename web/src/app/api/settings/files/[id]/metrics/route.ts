@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
 import { authOptions, getDbUserId, getProfileAccessLevel } from "@/lib/auth";
 import { sql } from "@/lib/db";
+import { isValidUUID } from "@/lib/utils";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -34,10 +35,18 @@ export async function PUT(
     }
 
     const { id: fileId } = await params;
+
+    if (!isValidUUID(fileId)) {
+      return NextResponse.json(
+        { error: "Bad Request", message: "Invalid file ID" },
+        { status: 400 },
+      );
+    }
+
     const body = (await request.json()) as UpdateMetricRequest;
 
     // Validate request
-    if (!body.metricId) {
+    if (!body.metricId || !isValidUUID(body.metricId)) {
       return NextResponse.json(
         { error: "Bad Request", message: "metricId is required" },
         { status: 400 },
