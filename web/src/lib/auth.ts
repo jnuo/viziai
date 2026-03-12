@@ -142,6 +142,17 @@ export const authOptions: NextAuthOptions = {
           }
         }
       }
+      // Refresh isAdmin from DB on every token refresh (not just initial sign-in)
+      if (token.dbId && !user) {
+        try {
+          const result = await sql`
+            SELECT is_admin FROM users WHERE id = ${token.dbId}
+          `;
+          token.isAdmin = result[0]?.is_admin === true;
+        } catch {
+          // Keep existing value on DB error
+        }
+      }
       return token;
     },
   },
